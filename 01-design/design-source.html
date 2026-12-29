@@ -1,0 +1,829 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>أكوا زين | الصفحة الرئيسية</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&amp;family=Outfit:wght@300;400;600&amp;family=Inter:wght@300;400;500;600&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#FBF8F2}
+a{color:inherit;text-decoration:none}a:hover{opacity:.85}
+.wrap{max-width:1280px;margin:0 auto;padding:0 48px;box-sizing:border-box}
+.en{font-family:'Outfit',sans-serif}
+.eb{font-family:'Outfit',sans-serif;letter-spacing:.32em;font-size:12px;text-transform:uppercase;color:#13866F!important;font-weight:600}
+.bw{filter:saturate(.8) contrast(1.03);transition:filter 1s,transform 1s}.hov:hover .bw{filter:saturate(1.05);transform:scale(1.04)}
+.fld input,.fld select,.fld textarea{font-family:inherit;font-size:18px;font-weight:500;color:#2E333B;background:#FFFFFF;border:1.5px solid #CDBE9F;border-radius:16px;padding:15px 18px;outline:none;width:100%;box-sizing:border-box;margin-top:8px;text-align:right}
+.fld ::placeholder{color:#6B7280;opacity:1;font-weight:500}
+.fld input[type=checkbox]{width:20px;height:20px;padding:0;margin:0;border-radius:6px}
+.fld option{color:#2E333B}.fld input:focus,.fld select:focus,.fld textarea:focus{border-color:#13866F;box-shadow:0 0 0 3px rgba(26,188,156,.22)}
+.sug:hover,.sug:focus{background:#F7F3EC;outline:none}
+.cgrid{display:flex!important;flex-wrap:wrap;justify-content:center}.cgrid>*{flex:1 1 var(--b)!important;max-width:calc(var(--b) * 1.9)!important;min-width:0;box-sizing:border-box}
+.lift{transition:transform .4s,border-color .4s}.lift:hover{transform:translateY(-6px);border-color:#1ABC9C!important}
+@media (hover:none),(pointer:coarse){.cur{display:none!important}}
+@media (max-width:760px){.stats{grid-template-columns:1fr 1fr!important;row-gap:26px!important;padding-top:36px!important;padding-bottom:36px!important}.stats span.en{font-size:34px!important}.stats>div>span:not(.en){font-size:12px!important}.stats>div:nth-child(3){border-right:0!important}.wrap{padding:0 20px}.hide-sm{display:none!important}.show-sm{display:flex!important}h1{font-size:40px!important;line-height:1.2!important}h2{font-size:30px!important}section:not(#top){padding-top:64px!important;padding-bottom:64px!important}#top{height:auto!important;min-height:620px}#top>.wrap{padding-top:90px!important;padding-bottom:70px!important}[style*="font-size:44px"],[style*="font-size:46px"],[style*="font-size:48px"]{font-size:28px!important}[style*="font-size:38px"],[style*="font-size:42px"]{font-size:26px!important}[style*="font-size:54px"]{font-size:38px!important}[style*="font-size:32px"]{font-size:24px!important}[style*="gap:110px"],[style*="gap:90px"],[style*="gap:70px"],[style*="gap:64px"],[style*="gap:56px"]{gap:36px!important}ul[style*="repeat(2"]{grid-template-columns:1fr!important}.fld{grid-template-columns:1fr!important;gap:14px!important}[style*="padding:20px 26px"]{border-radius:20px!important;padding:16px 18px!important}.lang .lt{display:none}.lang a{padding:7px 9px!important}header .wrap{height:72px!important}header img{height:52px!important}[style*="padding:30px;border-radius"],[style*="padding:32px"]{padding:22px!important}.cgrid>*{max-width:100%!important}[style*="--b:140px"]>*,[style*="--b:150px"]>*,[style*="--b:96px"]>*{flex:1 1 40%!important}}
+@media (min-width:761px){.show-sm{display:none!important}}.drawer{animation:dIn .28s ease-out}@keyframes dIn{from{transform:translateX(100%)}to{transform:none}}
+
+body,button,input,select,textarea{font-family:'IBM Plex Sans Arabic','Inter',sans-serif;font-feature-settings:normal}
+.en,[lang=en]{font-family:'Outfit','Inter',sans-serif}
+.eb{font-family:'Inter',sans-serif!important}
+:where(h1,h2,h3,p,li,a,button,span,div,label):not(.en):not(.eb):not([lang=en]){letter-spacing:0!important}
+h1,h2,h3{font-family:'IBM Plex Sans Arabic','Outfit',sans-serif;letter-spacing:0}
+h1 b,h2 b,h1 strong,h2 strong{font-weight:700}
+body{font-weight:600}
+h1,h2{font-weight:600}
+b,strong{font-weight:700}
+header nav a{white-space:nowrap}
+header nav{gap:22px!important}
+.pills{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;width:100%;text-align:right}.pills li{display:flex;align-items:center;gap:9px;padding:11px 12px;border-radius:14px;background:#FBF8F2;border:1px solid #EDE3D0;font-size:14px;line-height:1.5;color:#2E333B;font-weight:500;min-height:44px;box-sizing:border-box}.pills li::before{content:"";flex:0 0 20px;height:20px;border-radius:50%;background:#1ABC9C url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M3.5 8.5l3 3 6-7' fill='none' stroke='%23fff' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/12px no-repeat}#services>.wrap>div:not(.cgrid) .pills li{background:#FFFFFF}@media (max-width:760px){.pills{gap:6px}.pills li{font-size:12.5px;padding:9px 8px;gap:7px;border-radius:12px}.pills li::before{flex-basis:17px;height:17px;background-size:10px}}
+
+footer a:hover,header nav a:hover{color:#F28C28}
+#top .eb,header .eb{color:#1ABC9C!important}footer .eb{color:#FFFFFF!important}
+
+.acts{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:8px}
+.btn-s,.btn-o{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:46px;padding:0 26px;border-radius:999px;font-size:15px;font-weight:700;letter-spacing:0;transition:transform .2s,background .2s,color .2s;white-space:nowrap;box-sizing:border-box}
+.btn-s{background:#F28C28;color:#2E333B;border:1px solid #F28C28}
+.btn-s::after{content:"←";font-weight:700}
+.btn-s:hover{background:#2E333B;border-color:#2E333B;color:#FFFFFF;transform:translateY(-2px)}
+.btn-o{background:transparent;color:#2E333B;border:1.5px solid #2E333B}
+.btn-o:hover{background:#2E333B;color:#FFFFFF;transform:translateY(-2px)}
+#services h3,#about h3{text-align:center}
+
+.gcar{display:grid;grid-auto-flow:column;grid-template-rows:repeat(2,220px);grid-auto-columns:280px;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px;scrollbar-width:thin}
+@media (max-width:760px){
+.gcar{grid-template-rows:repeat(2,150px);grid-auto-columns:170px;gap:10px}
+[aria-label="اختر الفيلم"]{flex-wrap:nowrap!important;gap:16px!important;overflow-x:auto;justify-content:center;max-width:100%}
+[aria-label="اختر الفيلم"] button{font-size:14px!important;white-space:nowrap;letter-spacing:0!important}
+.cgrid.two>*,.cgrid.twop>*{flex:1 1 calc(50% - 8px)!important;max-width:calc(50% - 6px)!important;min-width:0!important}
+.cgrid.two{gap:10px!important}
+.cgrid.two>*{padding:18px 10px!important;border-radius:18px!important}
+.cgrid.two h3{font-size:17px!important}
+.cgrid.two p{font-size:13px!important;line-height:1.7!important}
+.cgrid.twop{gap:14px!important}
+.cgrid.twop>button>span{font-size:13px!important;margin-top:0!important}
+.cgrid.twop>button>span:nth-child(2){font-size:16px!important}
+.cgrid.twop>button>span:nth-child(5){display:none}
+}
+
+.eco-split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:56px;align-items:center}
+.eco-text{display:flex;flex-direction:column;align-items:flex-start;gap:18px;text-align:right}
+.eco-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.eco-grid>div{padding:26px 18px!important}
+@media (max-width:760px){.eco-split{grid-template-columns:1fr;gap:28px}.eco-text{align-items:center;text-align:center}.eco-grid{gap:10px}.eco-grid>div{padding:18px 10px!important;border-radius:18px!important}.eco-grid h3{font-size:17px!important}.eco-grid p{font-size:13px!important;line-height:1.7!important}}
+.mq{overflow:hidden;width:100%;direction:ltr;-webkit-mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)}.mq-t{display:flex;gap:14px;width:max-content;animation:mq var(--d,45s) linear infinite}.mq.rev .mq-t{animation-direction:reverse}.mq:hover .mq-t{animation-play-state:paused}@keyframes mq{to{transform:translateX(-50%)}}@media (prefers-reduced-motion:reduce){.mq-t{animation:none}.mq{overflow-x:auto}}
+@media (max-width:760px){.vbox{padding:24px 16px!important;border-radius:28px!important}.vg3{grid-template-columns:1fr!important}.vg6{grid-template-columns:repeat(3,minmax(0,1fr))!important}}
+@media (max-width:760px){.certs{gap:8px!important}.certs>div{padding:16px 6px!important;gap:5px!important;border-radius:18px!important}.certs .en:first-child{font-size:16px!important}.certs>div>span:last-child{font-size:12.5px!important;line-height:1.5}}
+.btrack{display:flex;gap:28px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;padding:4px 4px 12px;scrollbar-width:none}.btrack::-webkit-scrollbar{display:none}.barr{all:unset;cursor:pointer;width:52px;height:52px;border-radius:50%;border:1.5px solid #2E333B;display:flex;align-items:center;justify-content:center;color:#2E333B;background:#FFFFFF;transition:.2s}.barr:hover{background:#F28C28;border-color:#F28C28;transform:translateY(-2px)}
+</style>
+</helmet>
+<div ref="{{rootRef}}" style="font-family:'IBM Plex Sans Arabic','Inter',sans-serif;color:#2E333B;background:#FBF8F2;width:100%">
+<div ref="{{curRef}}" class="cur" aria-hidden="true" style="position:fixed;left:0;top:0;width:34px;height:34px;margin:-17px 0 0 -17px;border-radius:50%;border:1.5px solid rgba(26,188,156,.8);pointer-events:none;z-index:60;transition:width .25s,height .25s,margin .25s,background .25s;opacity:0"></div>
+<div ref="{{dotRef}}" class="cur" aria-hidden="true" style="position:fixed;left:0;top:0;width:6px;height:6px;margin:-3px 0 0 -3px;border-radius:50%;background:#F28C28;pointer-events:none;z-index:61;opacity:0"></div>
+
+<!-- HEADER -->
+<header style="position:sticky;top:0;z-index:30;background:#E8DCC4;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:3px solid #F28C28;box-shadow:0 8px 24px rgba(46,51,59,.12)">
+<div class="wrap" style="display:flex;align-items:center;justify-content:space-between;gap:20px;height:92px">
+<a href="#top" aria-label="أكوا زين - الرئيسية"><img src="data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIj8+PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjQwIDQwIDkzOCA3ODEuNjE0Ij48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSg0MCw0MCkiPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKC0wLjAwMDA5OTk5OTk5OTk4OTEwODgsNzQxLjg2NDI3MDUwODMyNzEpIj48cGF0aCBmaWxsPSIjRjI4QzI4IiBkPSJNNDIxLjE5NDE4LC02OTIuNTAxNzRjLTQzLjI3MDk0LDE3LjQ4MjU2IC03My41NDc5LDU3LjE5MDc3IC03OC45NTIzNSwxMDMuNTQ2MDFjLTUuNDA0NDUsNDYuMzU1MjIgMTQuOTI1NjQsOTEuOTYzNTkgNTMuMDE0MTksMTE4LjkzMTY4YzEzLjUwNTAzLDkuNTYyMDYgMzEuNjUzNDIsOS4yNTMxOCA0NC44MjUyMywtMC43NjI5MmMxMy4xNzE4MSwtMTAuMDE2MSAxOC4zMTkzNiwtMjcuNDIxOTIgMTIuNzE0MSwtNDIuOTkxMWMtMTEuMjQ5NjksLTMxLjI0NDM2IC0zLjI5MjEyLC02Ni4xNzg2NCAyMC4zNzk3MywtODkuNDY4MzJjMjMuNjcxODUsLTIzLjI4OTY4IDU4LjczMTAyLC0zMC42Nzc2NCA4OS43ODgxNSwtMTguOTIwOTRjMzEuMDU3MTMsMTEuNzU2NzEgNTIuNDM1MzIsNDAuNTA5MSA1NC43NTA1Myw3My42MzYyMWwzMS44MjcxNSwtMi4yMjY2NWMtMy4xODUxMywtNDUuNTQ4NzUgLTMyLjU4MDYxLC04NS4wODE1NyAtNzUuMjgzNjEsLTEwMS4yNDU5NmMtNDIuNzAzLC0xNi4xNjQ0IC05MC45MDgyLC02LjAwNTgyIC0xMjMuNDU2NDYsMjYuMDE2NzRjLTMyLjU0ODI3LDMyLjAyMjU1IC00My40OTAzOCw4MC4wNTU5NyAtMjguMDIzNDEsMTIzLjAxNjQ4YzAuODg1NjIsMi40NTg1OCAwLjA3Mjg1LDUuMjA3NTEgLTIuMDA3MzUsNi43ODkxOWMtMi4wODAyLDEuNTgxNjggLTQuOTQ2MzQsMS42MzAwNCAtNy4wNzg3MiwwLjExOTQxYy0yOC41NjYyMywtMjAuMjI2MSAtNDMuODEzNjYsLTU0LjQzMjI4IC0zOS43NjAzMywtODkuMTk4NTdjNC4wNTMzMywtMzQuNzY2MjkgMjYuNzYwOSwtNjQuNTQ3MzcgNTkuMjEzOTUsLTc3LjY1OTM2ek01MTYuODA1OTIsLTM1NC44MjE3OGM0My4yNzA5NCwtMTcuNDgyNTYgNzMuNTQ3OSwtNTcuMTkwNzcgNzguOTUyMzUsLTEwMy41NDYwMWM1LjQwNDQ1LC00Ni4zNTUyMiAtMTQuOTI1NjQsLTkxLjk2MzU5IC01My4wMTQxOSwtMTE4LjkzMTY4Yy0xMy41MDUwMywtOS41NjIwNiAtMzEuNjUzNDIsLTkuMjUzMTggLTQ0LjgyNTIzLDAuNzYyOTJjLTEzLjE3MTgxLDEwLjAxNjEgLTE4LjMxOTM2LDI3LjQyMTkyIC0xMi43MTQxLDQyLjk5MTFjMTEuMjQ5NjksMzEuMjQ0MzYgMy4yOTIxMiw2Ni4xNzg2NCAtMjAuMzc5NzMsODkuNDY4MzJjLTIzLjY3MTg1LDIzLjI4OTY4IC01OC43MzEwMiwzMC42Nzc2NCAtODkuNzg4MTUsMTguOTIwOTRjLTMxLjA1NzEzLC0xMS43NTY3MSAtNTIuNDM1MzIsLTQwLjUwOTEgLTU0Ljc1MDUzLC03My42MzYyMWwtMzEuODI3MTUsMi4yMjY2NWMzLjE4NTEzLDQ1LjU0ODc1IDMyLjU4MDYxLDg1LjA4MTU3IDc1LjI4MzYxLDEwMS4yNDU5NmM0Mi43MDMsMTYuMTY0NCA5MC45MDgyLDYuMDA1ODIgMTIzLjQ1NjQ2LC0yNi4wMTY3NGMzMi41NDgyNywtMzIuMDIyNTUgNDMuNDkwMzgsLTgwLjA1NTk3IDI4LjAyMzQxLC0xMjMuMDE2NDhjLTAuODg1NjIsLTIuNDU4NTggLTAuMDcyODUsLTUuMjA3NTEgMi4wMDczNSwtNi43ODkxOWMyLjA4MDIsLTEuNTgxNjggNC45NDYzNCwtMS42MzAwNCA3LjA3ODcyLC0wLjExOTQxYzI4LjU2NjIzLDIwLjIyNjEgNDMuODEzNjYsNTQuNDMyMjggMzkuNzYwMzMsODkuMTk4NTdjLTQuMDUzMzMsMzQuNzY2MjkgLTI2Ljc2MDksNjQuNTQ3MzcgLTU5LjIxMzk1LDc3LjY1OTM2eiI+PC9wYXRoPjxwYXRoIGZpbGw9IiMxQUJDOUMiIGQ9Ik00OTIuNDUzNjcsLTczMy42Mjc2NmMtNy4xMDE3NSw0LjkxNzE3IC0xMS45NTkyNywxMi40NTQxMiAtMTMuNTAzOTQsMjAuOTUyNzljLTEuNTQ0NjcsOC40OTg2NyAwLjM1MDA1LDE3LjI2Mjg3IDUuMjY3MzIsMjQuMzY0NTVjLTQuOTE3MTcsLTcuMTAxNzUgLTEyLjQ1NDEyLC0xMS45NTkyNyAtMjAuOTUyNzksLTEzLjUwMzk0Yy04LjQ5ODY3LC0xLjU0NDY3IC0xNy4yNjI4NywwLjM1MDA1IC0yNC4zNjQ1NSw1LjI2NzMyYzcuMTAxNzUsLTQuOTE3MTcgMTEuOTU5MjcsLTEyLjQ1NDEyIDEzLjUwMzk0LC0yMC45NTI3OWMxLjU0NDY3LC04LjQ5ODY3IC0wLjM1MDA1LC0xNy4yNjI4NyAtNS4yNjczMiwtMjQuMzY0NTVjNC45MTcxNyw3LjEwMTc1IDEyLjQ1NDEyLDExLjk1OTI3IDIwLjk1Mjc5LDEzLjUwMzk0YzguNDk4NjcsMS41NDQ2NyAxNy4yNjI4NywtMC4zNTAwNSAyNC4zNjQ1NSwtNS4yNjczMnoiPjwvcGF0aD48cGF0aCBmaWxsPSIjMkUzMzNCIiBkPSJNMzAuNjMxNjcsLTIwMy4yMTIxNWMtMi4zMjYzNiwwIC00LjE3Mzk0LC0wLjc0NDU4IC01LjU0Mjc0LC0yLjIzMzczYy0xLjM2ODgsLTEuNDg5MTYgLTIuMDUzMiwtMy40NjcwOSAtMi4wNTMyLC01LjkzMzhjMCwtMi41NjcwNyAwLjY1OTMxLC00LjU3MDA5IDEuOTc3OTMsLTYuMDA5MDdjMS4zMTg2MiwtMS40Mzg5OCAzLjE5MTI5LC0yLjE1ODQ3IDUuNjE4MDEsLTIuMTU4NDdjMi4zMjYzNiwwIDQuMTU2MzksMC43MTE5NCA1LjQ5MDExLDIuMTM1ODNjMS4zMzM3MSwxLjQyMzg4IDIuMDAwNTcsMy40MzQ0NSAyLjAwMDU3LDYuMDMxN2MwLDIuNTI3MDggLTAuNjg0NCw0LjUyMDEgLTIuMDUzMiw1Ljk3OTA3Yy0xLjM2ODgsMS40NTg5NyAtMy4xODEyOSwyLjE4ODQ2IC01LjQzNzQ4LDIuMTg4NDZ6TTM0LjU3NjI0LC0xMjQuNTUxMTRoLTMuODE2NjJjLTMuMDM3OTIsMCAtNS44ODc5NSwtMC4yOTMxNSAtOC41NTAwOSwtMC44Nzk0NmMtMi42NjIxNCwtMC41ODYzIC01LjE0MTMsLTEuNDc1OTUgLTcuNDM3NDcsLTIuNjY4OTNjLTQuNzYzNjQsLTIuNTQ2NjkgLTguNDE2NTUsLTYuMTkzOTMgLTEwLjk1ODcxLC0xMC45NDE3MmMtMi41NDIxNywtNC43NDc3OSAtMy44MTMyNSwtMTAuMTM0NzEgLTMuODEzMjUsLTE2LjE2MDc0YzAsLTMuOTM5NjMgMC41MTE0MSwtNy45OTIyNiAxLjUzNDI0LC0xMi4xNTc4OWMxLjAyMjgzLC00LjE2NTYzIDIuNDA2NTMsLTcuODY3MzkgNC4xNTExMSwtMTEuMTA1MjZoMTUuMzQzNTZjLTEuMDkyNjIsMy45MzA1OSAtMS45NjIyNyw4LjAxODg4IC0yLjYwODk0LDEyLjI2NDg3Yy0wLjY0NjY3LDQuMjQ1OTkgLTAuOTcwMDEsOC4wMjI2NCAtMC45NzAwMSwxMS4zMjk5M2MwLDQuOTQxNyAxLjMxMDg5LDguOTEzNzggMy45MzI2NiwxMS45MTYyM2MyLjYyMTc3LDMuMDAyNDUgNi4wMDc3NCw0LjUwMzY4IDEwLjE1Nzg5LDQuNTAzNjhoOS45NTEzYzQuNDE4MjgsMCA4LC0zLjU4MTcyIDgsLTh2LTU1Ljc4NjA1djBoMTcuNDk1MjR2MHYzMS43MjI0OGMwLDMuNzU1NzcgMy4wNDQ2NSw2LjgwMDQyIDYuODAwNDIsNi44MDA0Mmg3LjM2NzEyYzAuMjE3ODgsMCAwLjM2ODExLDAgMC40NTA2OSwwaDUuODAzMDRjMCwwIC0yLjgwNTMyLDAgMCwwaDI0NS4zMTgwOGMyLjgwMjYzLDAgMCwwIDAsMGg1Ljc5OTk3YzAuMDgyNjQsMCAwLjIzMjc5LDAgMC40NTA0NSwwaDkuOTIzMDJjNC40MTgyOCwwIDgsLTMuNTgxNzIgOCwtOHYtMzAuNTIyODl2MGgxNy40OTUyNHYwdjM1LjQyMTQzYzAsOS4zODkyNiAtNy42MTE1LDE3LjAwMDc2IC0xNy4wMDA3NiwxNy4wMDA3NmgtMTguNDE3NDljLTAuMjE3NjcsMCAtMC4zNjc4MiwwIC0wLjQ1MDQ1LDBoLTUuNzk5OTdjMCwwIDIuODAyNjMsMCAwLDBoLTI0NS4zMTgwOGMtMi44MDUzMiwwIDAsMCAwLDBoLTUuODAzMDRjLTAuMDgyNTksMCAtMC4yMzI4MiwwIC0wLjQ1MDY5LDBoLTE0LjI3MjhjLTAuNzgyNSw4LjQ1MTI0IC0zLjg4ODUyLDE0Ljc3NDU3IC05LjMxODA3LDE4Ljk3MDAxYy01LjQyOTU1LDQuMTk1NDMgLTEzLjA5MjA3LDYuMjkzMTUgLTIyLjk4NzU3LDYuMjkzMTV6TTM0Mi42ODQwMiwtMTI1LjU4MzM2Yy0yLjMyNjM2LDAgLTQuMTM2MjEsLTAuNzM3MDMgLTUuNDI5NTUsLTIuMjExMDljLTEuMjkzMzQsLTEuNDc0MDYgLTEuOTQwMDEsLTMuMzg0MDggLTEuOTQwMDEsLTUuNzMwMDZjMCwtMi4zNzYxNiAwLjY0NjY3LC00LjI5MzcyIDEuOTQwMDEsLTUuNzUyNjljMS4yOTMzNCwtMS40NTg5NyAzLjEwMzE5LC0yLjE4ODQ2IDUuNDI5NTUsLTIuMTg4NDZjMi4yOTYxNywwIDQuMDgwOTMsMC43MDQ0IDUuMzU0MjgsMi4xMTMxOWMxLjI3MzM1LDEuNDA4NzkgMS45MTAwMiwzLjM1MTQ1IDEuOTEwMDIsNS44Mjc5NmMwLDIuNDc2NTIgLTAuNjYxNzYsNC40MTkxNyAtMS45ODUyOSw1LjgyNzk2Yy0xLjMyMzUzLDEuNDA4NzkgLTMuMDgzMiwyLjExMzE5IC01LjI3OTAxLDIuMTEzMTl6TTM2MS44NDY0OCwtMTI1LjU4MzM2Yy0yLjI2NTk5LDAgLTQuMDYwNzUsLTAuNzIxOTQgLTUuMzg0MjcsLTIuMTY1ODJjLTEuMzIzNTMsLTEuNDQzODggLTEuOTg1MjksLTMuMzY4OTkgLTEuOTg1MjksLTUuNzc1MzNjMCwtMi40MzY1MiAwLjY2MTc2LC00LjM2OTE4IDEuOTg1MjksLTUuNzk3OTdjMS4zMjM1MywtMS40Mjg3OSAzLjExODI4LC0yLjE0MzE4IDUuMzg0MjcsLTIuMTQzMThjMi4yNjU5OSwwIDQuMDQzMiwwLjcwNjg1IDUuMzMxNjQsMi4xMjA1NWMxLjI4ODQ0LDEuNDEzNyAxLjkzMjY2LDMuMzUzOSAxLjkzMjY2LDUuODIwNjFjMCwyLjQzNjUyIC0wLjY2OTMxLDQuMzY5MTggLTIuMDA3OTMsNS43OTc5N2MtMS4zMzg2MiwxLjQyODc5IC0zLjA5MDc0LDIuMTQzMTggLTUuMjU2MzcsMi4xNDMxOHpNNDEzLjcxMzc2LC0yMTQuNDc1M2MtMi4zMjYzNiwwIC00LjE3Mzk0LC0wLjc0NDU4IC01LjU0Mjc0LC0yLjIzMzczYy0xLjM2ODgsLTEuNDg5MTYgLTIuMDUzMiwtMy40NjcwOSAtMi4wNTMyLC01LjkzMzhjMCwtMi41NjcwNyAwLjY1OTMxLC00LjU3MDA5IDEuOTc3OTMsLTYuMDA5MDdjMS4zMTg2MiwtMS40Mzg5OCAzLjE5MTI5LC0yLjE1ODQ3IDUuNjE4MDEsLTIuMTU4NDdjMi4zMjYzNiwwIDQuMTU2MzksMC43MTE5NCA1LjQ5MDExLDIuMTM1ODNjMS4zMzM3MSwxLjQyMzg4IDIuMDAwNTcsMy40MzQ0NSAyLjAwMDU3LDYuMDMxN2MwLDIuNTI3MDggLTAuNjg0NCw0LjUyMDEgLTIuMDUzMiw1Ljk3OTA3Yy0xLjM2ODgsMS40NTg5NyAtMy4xODEyOSwyLjE4ODQ2IC01LjQzNzQ4LDIuMTg4NDZ6TTM3OS4xMjg2LC0xMjkuOTQ3ODVsNi42MzI3MiwtMTIuMjQ3OTNjMS45MTUxMSwxLjE2MjggMy42ODI1MiwyIDUuMzAyMjIsMi41MTE2YzEuNjE5NywwLjUxMTYgMy4zMjE0NSwwLjc2NzQxIDUuMTA1MjYsMC43Njc0MWMyLjg5NzU3LDAgNS4yNDM3MywtMS4wMTczNSA3LjAzODQ5LC0zLjA1MjA2YzEuNzk0NzYsLTIuMDM0NzEgMi42OTIxNCwtNC44ODkwNSAyLjY5MjE0LC03Ljg0NTQ3di01Mi40MjIxOXYwaDE3LjYzMTA2djB2NTMuODgwMDNjMCw0Ljg5MjY3IC0xLjAxMDM4LDkuMjAxNDggLTMuMDMxMTMsMTIuOTI2NDRjLTIuMDIwNzYsMy43MjQ5NiAtNC44MzYyNyw2LjYyNzgxIC04LjQ0NjU0LDguNzA4NTZjLTMuNjEwMjcsMi4wODA3NCAtNy44NTcyMiwzLjEyMTEyIC0xMi43NDA4MywzLjEyMTEyYy0zLjQ4ODQsMCAtNi44MjQzNywtMC40NTEyNCAtMTAuMDA3OTMsLTEuMzUzNzFjLTMuMTgzNTUsLTAuOTAyNDcgLTYuNTc1MzcsLTIuNTY3MDcgLTEwLjE3NTQ2LC00Ljk5Mzc5ek00ODEuNTMwNDksLTIyOS44MTQzaDE3LjQ5NTI0djB2ODB2MGgtMTcuNDk1MjR2MHpNNTgzLjU3NzU5LC0xNjMuNzEzNmg1LjY3NzAxYzAsMCAtMi42OTc4NiwwIDAsMGgyNDUuMzE4MDhjMi44MDI2MywwIDAsMCAwLDBoNS43OTk5N2MwLjA4MjY0LDAgMC4yMzI3OSwwIDAuNDUwNDUsMGgzMi40NDM2M2M0LjMxMjY1LDAgNy44MDg3NSwtMy40OTYxIDcuODA4NzUsLTcuODA4NzV2LTEyLjk4MzUyYzAsLTQuNDE4MjggLTMuNTgxNzIsLTggLTgsLThoLTI1Ljg2MTg5djB2LTEyLjE4MzM4YzEuMTkyOTgsLTIuNDU2MTQgMi40Njg1OSwtNC43ODE5MyAzLjgyNjgyLC02Ljk3NzM2YzEuMzU4MjMsLTIuMTk1NDQgMi44ODQzNiwtNC4zMTU2IDQuNTc4MzgsLTYuMzYwNWMzLjkyOTgyLC00LjYzMTU4IDguNTAzODcsLTguNzM2ODQgMTMuNzIyMTMsLTEyLjMxNTc5YzUuMjE4MjYsLTMuNTc4OTUgMTEuMTQxNDksLTYuNTY2NjkgMTcuNzY5NjksLTguOTYzMjJsNi40Njg2MSwxNS44NzEwMWMtMi45ODczNiwwLjgyMTczIC01Ljg4NDM2LDEuODQzOCAtOC42OTEsMy4wNjYyMWMtMi44MDY2NCwxLjIyMjQgLTUuNDM3ODQsMi41OTUxNiAtNy44OTM2LDQuMTE4MjZjLTIuNDU1NzYsMS41MjMxIC00LjYzNTkxLDMuMTE2MzggLTYuNTQwNDYsNC43Nzk4NGMtMS45MDQ1NSwxLjY2MzQ1IC0zLjQ4ODQsMy4zNTIgLTQuNzUxNTUsNS4wNjU2M2g1LjAwMzk0YzE1LjQ2Mzk3LDAgMjgsMTIuNTM2MDMgMjgsMjh2MTMuMTA2OTljMCw4LjU1MTUxIC02LjkzMjM3LDE1LjQ4Mzg4IC0xNS40ODM4OCwxNS40ODM4OGgtNDIuMzk5NTdjLTAuMjE3NjcsMCAtMC4zNjc4MiwwIC0wLjQ1MDQ1LDBoLTUuNzk5OTdjMCwwIDIuODAyNjMsMCAwLDBoLTI0NS4zMTgwOGMtMi42OTc4NiwwIDAsMCAwLDBoLTUuNjc3MDFjLTAuMDg0NDEsMCAtMC4yMzEzOCwwIC0wLjQ0MDksMGgtMTQuMTA5OTVjLTAuMDY0NzQsOC4wODg4IC0yLjYwNjEsMTQuNDA0NzggLTcuNjI0MSwxOC45NDc5NGMtNS4wODM1OCw0LjYwMjU0IC0xMi4zOTM1Myw2LjkwMzggLTIxLjkyOTg2LDYuOTAzOGMtNC42MjEwMSwwIC04LjgxMTczLC0wLjQ3NDA2IC0xMi41NzIxNiwtMS40MjIxOWMtMy43NjA0MywtMC45NDgxMyAtNy4yNjk3NywtMi4zODQ2NSAtMTAuNTI4MDMsLTQuMzA5NThsNi42MDMzLC0xMi41MTUwMmMzLjAyODExLDEuNzE1MTUgNS44NTgxNSwyLjg5MzYyIDguNDkwMTEsMy41MzUzOGMyLjYzMTk2LDAuNjQxNzcgNS4yNTU5OSwwLjk2MjY1IDcuODcyMSwwLjk2MjY1YzMuOTY5ODEsMCA3LjAwOTgxLC0xLjA0MjQ0IDkuMTE5OTcsLTMuMTI3MzNjMi4xMTAxNywtMi4wODQ4OSAzLjE2NTI1LC00Ljc1MDQxIDMuMTY1MjUsLTcuOTk2NTh2LTAuOTc5MDdoLTguNTE5NDdjLTguNTY1MiwwIC0xNS4wNjE1NSwtMi4xOTA3MiAtMTkuNDg5MDIsLTYuNTcyMTZjLTQuNDI3NDgsLTQuMzgxNDQgLTYuNjQxMjEsLTEwLjQxMTQzIC02LjY0MTIxLC0xOC4wODk5OGMwLC02LjExNTgzIDEuNTYxNzgsLTExLjIzMzkyIDQuNjg1MzUsLTE1LjM1NDI4YzMuMTIzNTcsLTQuMTIwMzUgNy4zNTUwNCwtNy4yMTgwNyAxMi42OTQ0MiwtOS4yOTMxNWM1LjMzOTM4LC0yLjA3NTA4IDExLjMyMjc4LC0zLjExMjYyIDE3Ljk1MDIyLC0zLjExMjYyaDE2LjcyNDQxdjB2MzEuNzUwNzNjMCwzLjc0MDE2IDMuMDMyLDYuNzcyMTcgNi43NzIxNyw2Ljc3MjE3aDcuMzM2NTFjMC4yMDk1MywwIDAuMzU2NSwwIDAuNDQwOSwwek01NTEuNTMyNzcsLTE2My43MTM2di0yNC42MjM2aC0zLjAwNjIyYy00LjIxOTU3LDAgLTcuNTY5ODgsMS4xNDk5NyAtMTAuMDUwOTIsMy40NDk5MWMtMi40ODEwNCwyLjI5OTk0IC0zLjcyMTU2LDUuNTI0MjMgLTMuNzIxNTYsOS42NzI4NmMwLDMuODc4NSAwLjg4OTgzLDYuNzY0OTQgMi42Njk1LDguNjU5MjljMS43Nzk2NywxLjg5NDM2IDQuNTE0NDQsMi44NDE1NCA4LjIwNDMxLDIuODQxNTR6TTkxNS4yNDQxNiwtMjM1LjI0NDk5bDYuMDkwNTUsLTEuMDM3OTJjLTEuMzczMzMsLTAuNjcxNTcgLTIuNTIxMjIsLTEuNjM2NDggLTMuNDQzNjksLTIuODk0NzRjLTAuOTIyNDcsLTEuMjU4MjUgLTEuMzgzNywtMi43MjQ1OCAtMS4zODM3LC00LjM5ODk4YzAsLTMuMTA4MDkgMS4wNzUyNywtNS41NDE5OCAzLjIyNTgxLC03LjMwMTY1YzIuMTUwNTQsLTEuNzU5NjcgNS4wMTAzOCwtMi42Mzk1MSA4LjU3OTUyLC0yLjYzOTUxYzMuNjE5NywwIDYuNjYyOSwwLjcwNzA0IDkuMTI5NjEsMi4xMjExMmwtMi4yNDEwOSw1LjczMDYyYy0wLjk0MjQ2LC0wLjQ5MTIzIC0xLjkwMjQ3LC0wLjg0MjExIC0yLjg4MDAyLC0xLjA1MjYzYy0wLjk3NzU1LC0wLjIxMDUzIC0xLjk1NzU2LC0wLjMxNTc5IC0yLjk0MDAxLC0wLjMxNTc5Yy0xLjU0Mzg2LDAgLTIuNzQ5MjksMC40NTYxNCAtMy42MTYzLDEuMzY4NDJjLTAuODY3MDEsMC45MTIyOCAtMS4zMDA1MSwyLjExMDE3IC0xLjMwMDUxLDMuNTkzNjZjMCwxLjA5MjYyIDAuMzEzMzQsMi4wMzQ5IDAuOTQwMDEsMi44MjY4M2MwLjYyNjY4LDAuNzkxOTIgMS40MjYzNCwxLjM4MzMyIDIuMzk4OTksMS43NzQxOWMxLjUyMjcyLC0wLjI5MDUxIDIuOTEwNTcsLTAuNTE1OTQgNC4xNjM1NCwtMC42NzYyOWMxLjI1Mjk3LC0wLjE2MDM0IDIuMzg4NDIsLTAuMzAwNyAzLjQwNjM0LC0wLjQyMTA1YzEuMDE3OTIsLTAuMTIwMzUgMS44OTI4NSwtMC4xOTU2MiAyLjYyNDc5LC0wLjIyNTh2Ni44Mjk2N2MtMS4yNjMxNiwwLjA3MDE4IC0yLjk5NzM2LDAuMjIwNTMgLTUuMjAyNiwwLjQ1MTA1Yy0yLjIwNTI0LDAuMjMwNTIgLTQuNTEzMywwLjQ4NjEzIC02LjkyNDE2LDAuNzY2ODNjLTIuNDEwODYsMC4yODA3IC00LjU4ODk1LDAuNTUxNDEgLTYuNTM0MjQsMC44MTIxMWMtMS45NDUzLDAuMjYwNyAtMy4zMDk1NywwLjQ3NjMyIC00LjA5MjgzLDAuNjQ2ODZ6TTkxNy4xMzg4OSwtMjIzLjQ5ODUxaDE3LjU4NTc5djB2NzMuNjg0MjF2MGgtMTcuNTg1Nzl2MHoiPjwvcGF0aD48cGF0aCBmaWxsPSIjMkUzMzNCIiBkPSJNMzguNDYyLC03MC4zMTRjMy44MDY0LC02Ljk1ODc2IDExLjEwNjIzLC0xMS4yODYzMyAxOS4wMzgsLTExLjI4NjMzYzcuOTMxNzcsMCAxNS4yMzE2LDQuMzI3NTcgMTkuMDM4LDExLjI4NjMzbDM4LjQ2MTksNzAuMzE0aC0xOS45NDY3MmwtMzMuODY4MTgsLTYxLjkxNmMtMC43MzY2NSwtMS4zNDcwOSAtMi4xNDk2NSwtMi4xODQ4NiAtMy42ODUsLTIuMTg0ODZjLTEuNTM1MzUsMCAtMi45NDgzNSwwLjgzNzc4IC0zLjY4NSwyLjE4NDg2bC0zMy44NjgxOCw2MS45MTZoLTE5Ljk0Njcyek0xMTguNSwtNDBjMCwtMjIuOTc1MDUgMjEuOTM4MDUsLTQxLjYgNDksLTQxLjZjMjcuMDYxOTUsMCA0OSwxOC42MjQ5NSA0OSw0MS42YzAsMjIuOTc1MDUgLTIxLjkzODA1LDQxLjYgLTQ5LDQxLjZjLTI3LjA2MTk1LDAgLTQ5LC0xOC42MjQ5NSAtNDksLTQxLjZ6TTE2Ny41LC0xNC42NzVjMTcuMjAzNjcsMCAzMS4xNSwtMTEuMzM4MzkgMzEuMTUsLTI1LjMyNWMwLC0xMy45ODY2MSAtMTMuOTQ2MzMsLTI1LjMyNSAtMzEuMTUsLTI1LjMyNWMtMTcuMjAzNjcsMCAtMzEuMTUsMTEuMzM4MzkgLTMxLjE1LDI1LjMyNWMwLDEzLjk4NjYxIDEzLjk0NjMzLDI1LjMyNSAzMS4xNSwyNS4zMjV6TTI0Ni41LC04MHYzOS44NWMwLDEzLjM5MjkxIDEwLjg1NzA5LDI0LjI1IDI0LjI1LDI0LjI1aDguNWMxMy4zOTI5MSwwIDI0LjI1LC0xMC44NTcwOSAyNC4yNSwtMjQuMjV2LTM5Ljg1aDE3LjV2MzkuODVjMCwyMy4wNTc4OSAtMTguNjkyMTEsNDEuNzUgLTQxLjc1LDQxLjc1aC04LjVjLTIzLjA1Nzg5LDAgLTQxLjc1LC0xOC42OTIxMSAtNDEuNzUsLTQxLjc1di0zOS44NXpNMzYzLjQ2MiwtNzAuMzE0YzMuODA2NCwtNi45NTg3NiAxMS4xMDYyMywtMTEuMjg2MzMgMTkuMDM4LC0xMS4yODYzM2M3LjkzMTc3LDAgMTUuMjMxNiw0LjMyNzU3IDE5LjAzOCwxMS4yODYzM2wzOC40NjE5LDcwLjMxNGgtMTkuOTQ2NzJsLTMzLjg2ODE4LC02MS45MTZjLTAuNzM2NjUsLTEuMzQ3MDkgLTIuMTQ5NjUsLTIuMTg0ODYgLTMuNjg1LC0yLjE4NDg2Yy0xLjUzNTM1LDAgLTIuOTQ4MzUsMC44Mzc3OCAtMy42ODUsMi4xODQ4NmwtMzMuODY4MTgsNjEuOTE2aC0xOS45NDY3MnpNNDk5LC02Mi41di0xNy41aDEwN2M1LjUyMjg1LDAgMTAsNC40NzcxNSAxMCwxMHY3LjVoLTEuMDU4NTdsLTc5LjM5Mjg2LDQ1aDgwLjQ1MTQzdjE3LjVoLTEwN2MtNS41MjI4NSwwIC0xMCwtNC40NzcxNSAtMTAsLTEwdi03LjVoMS4wNTg1N2w3OS4zOTI4NiwtNDV6TTY2NS40NjIsLTcwLjMxNGMzLjgwNjQsLTYuOTU4NzYgMTEuMTA2MjMsLTExLjI4NjMzIDE5LjAzOCwtMTEuMjg2MzNjNy45MzE3NywwIDE1LjIzMTYsNC4zMjc1NyAxOS4wMzgsMTEuMjg2MzNsMzguNDYxOSw3MC4zMTRoLTE5Ljk0NjcybC0zMy44NjgxOCwtNjEuOTE2Yy0wLjczNjY1LC0xLjM0NzA5IC0yLjE0OTY1LC0yLjE4NDg2IC0zLjY4NSwtMi4xODQ4NmMtMS41MzUzNSwwIC0yLjk0ODM1LDAuODM3NzggLTMuNjg1LDIuMTg0ODZsLTMzLjg2ODE4LDYxLjkxNmgtMTkuOTQ2NzJ6TTEzNSw5LjI1YzE0Ljk0NTI3LDAgMjkuNzY2NTcsMi43MTEyMyA0My43NDQsOC4wMDJjMTIuMjIzODgsNC42MjY5MyAyNS4xODU3NCw2Ljk5Nzk4IDM4LjI1Niw2Ljk5OHYxNS41Yy0xNC45NDUyNywwIC0yOS43NjY1NywtMi43MTEyMyAtNDMuNzQ0LC04LjAwMmMtMTIuMjIzODgsLTQuNjI2OTMgLTI1LjE4NTc0LC02Ljk5Nzk4IC0zOC4yNTYsLTYuOTk4ek03NjQsMHYtODBoMTcuNXY4MHpNODE2LDB2LTU4LjFjMC4wMDAyLC05LjYxNzU4IDUuODYwNzIsLTE4LjI2NDMzIDE0Ljc5Mzk1LC0yMS44MjczNmM4LjkzMzIzLC0zLjU2MzAzIDE5LjEzNTkxLC0xLjMyMzA5IDI1Ljc1NTA1LDUuNjU0MzZsNTMuNTk4LDU2LjUwMmMxLjY4OTk1LDEuNzgxNDkgNC4yOTQ4NSwyLjM1MzQzIDYuNTc1NjgsMS40NDM3OWMyLjI4MDgzLC0wLjkwOTY0IDMuNzc3MTgsLTMuMTE3MjYgMy43NzczMiwtNS41NzI3OXYtNTguMWgxNy41djU4LjFjLTAuMDAwMiw5LjYxNzU4IC01Ljg2MDcyLDE4LjI2NDMzIC0xNC43OTM5NSwyMS44MjczNmMtOC45MzMyMywzLjU2MzAzIC0xOS4xMzU5MSwxLjMyMzA5IC0yNS43NTUwNSwtNS42NTQzNmwtNTMuNTk4LC01Ni41MDJjLTEuNjg5OTUsLTEuNzgxNDkgLTQuMjk0ODUsLTIuMzUzNDMgLTYuNTc1NjgsLTEuNDQzNzljLTIuMjgwODMsMC45MDk2NCAtMy43NzcxOCwzLjExNzI2IC0zLjc3NzMyLDUuNTcyNzl2NTguMXoiPjwvcGF0aD48L2c+PC9nPjwvc3ZnPg==" alt="أكوا زين AQUA ZAIN" style="height:68px;width:auto;display:block"></a>
+<nav class="hide-sm" style="display:flex;gap:30px;font-size:16px;letter-spacing:0;color:#2E333B;font-weight:600">
+<a href="#about">من نحن</a><a href="#services">خدماتنا</a><a href="#projects">المشاريع</a><a href="#studio">صمّم مسبحك</a><a href="#tenders">المناقصات</a><a href="#blog">المدونة</a><a href="#contact">تواصل</a>
+</nav>
+<div style="display:flex;align-items:center;gap:10px">
+<button type="button" onClick="{{openSearch}}" aria-label="بحث في الموقع" style="all:unset;cursor:pointer;display:flex;align-items:center;gap:10px;height:44px;padding:0 16px;border-radius:999px;border:1px solid rgba(46,51,59,.35);color:#2E333B;font-weight:600;font-size:16px">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-3.5-3.5"></path></svg><span class="hide-sm">بحث</span>
+</button>
+<button type="button" class="show-sm" onClick="{{toggleMenu}}" aria-expanded="{{menuOpen}}" aria-label="القائمة" style="all:unset;cursor:pointer;width:44px;height:44px;border-radius:50%;border:1px solid rgba(46,51,59,.35);align-items:center;justify-content:center;color:#2E333B"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"></path></svg></button>
+<div class="lang" role="group" aria-label="اللغة" style="display:flex;align-items:center;border:1px solid rgba(46,51,59,.35);border-radius:999px;padding:3px"><a href="#" aria-current="true" style="display:flex;align-items:center;gap:7px;padding:7px 12px;border-radius:999px;background:#FFFFFF;color:#2E333B;font-weight:600;font-size:15px"><svg aria-hidden="true" width="22" height="15" viewBox="0 0 30 20" style="display:block;border-radius:2px"><rect width="30" height="20" fill="#006C35"></rect><path d="M7 7.2h16M8.5 9.2h13M7.5 11h15" stroke="#FFFFFF" stroke-width="1.1" stroke-linecap="round" stroke-dasharray="1.6 1.1"></path><path d="M8 14.2h13.5l1.5-.9" stroke="#FFFFFF" stroke-width=".9" fill="none" stroke-linecap="round"></path></svg><span class="lt">العربية</span></a><a href="#" lang="en" style="display:flex;align-items:center;gap:7px;padding:7px 12px;border-radius:999px;color:#2E333B;font-size:16px;font-weight:600;font-family:'Outfit',sans-serif"><svg aria-hidden="true" width="22" height="15" viewBox="0 0 60 30" style="display:block;border-radius:2px"><clipPath id="ukc"><path d="M0 0v30h60V0z"></path></clipPath><clipPath id="ukt"><path d="M30 15h30v15zv15H0zH0V0zV0h30z"></path></clipPath><g clip-path="url(#ukc)"><path d="M0 0v30h60V0z" fill="#012169"></path><path d="M0 0l60 30m0-30L0 30" stroke="#FFFFFF" stroke-width="6"></path><path d="M0 0l60 30m0-30L0 30" clip-path="url(#ukt)" stroke="#C8102E" stroke-width="4"></path><path d="M30 0v30M0 15h60" stroke="#FFFFFF" stroke-width="10"></path><path d="M30 0v30M0 15h60" stroke="#C8102E" stroke-width="6"></path></g></svg><span class="lt">English</span></a></div>
+</div>
+</div>
+</header>
+<sc-if value="{{menuOpen}}" hint-placeholder-val="{{false}}">
+<div onClick="{{closeMenu}}" style="position:fixed;inset:0;z-index:60;background:rgba(20,24,30,.55);backdrop-filter:blur(3px)"></div>
+<nav aria-label="القائمة" class="drawer" style="position:fixed;top:0;right:0;bottom:0;z-index:61;width:min(82vw,330px);background:#6B7280;color:#FFFFFF;display:flex;flex-direction:column;padding:18px 18px 26px;box-shadow:-20px 0 50px rgba(0,0,0,.35);border-radius:26px 0 0 26px;overflow-y:auto;text-align:right">
+<div style="display:flex;align-items:center;justify-content:space-between;padding-bottom:14px;margin-bottom:10px;border-bottom:1px solid rgba(255,255,255,.15)">
+<img src="/_blob/b86fe1fd8216da3dabd18b415d574c9d" alt="أكوا زين" style="height:46px;width:auto">
+<button type="button" onClick="{{closeMenu}}" aria-label="إغلاق القائمة" style="width:42px;height:42px;border-radius:50%;border:1px solid rgba(255,255,255,.25);background:rgba(255,255,255,.08);color:#FFFFFF;font-size:20px;display:flex;align-items:center;justify-content:center;cursor:pointer">✕</button>
+</div>
+<sc-for list="{{menuLinks}}" as="m" hint-placeholder-count="8"><a href="{{m.href}}" onClick="{{closeMenu}}" style="display:flex;align-items:center;justify-content:space-between;padding:13px 14px;border-radius:14px;font-size:17px;font-weight:600;border-bottom:1px solid rgba(255,255,255,.07)"><span>{{m.label}}</span><span style="color:#1ABC9C;font-size:16px">‹</span></a></sc-for>
+<a href="#contact" onClick="{{closeMenu}}" style="margin-top:18px;background:#F28C28;color:#2E333B;font-weight:600;font-weight:700;padding:14px 20px;border-radius:999px;text-align:center">ابدأ مشروعك</a>
+</nav>
+</sc-if>
+
+<!-- SEARCH OVERLAY -->
+<sc-if value="{{searchOpen}}" hint-placeholder-val="{{false}}">
+<div style="position:fixed;inset:0;z-index:50;background:rgba(5,7,10,.78);backdrop-filter:blur(6px);display:flex;justify-content:center;align-items:flex-start;padding:110px 20px 20px">
+<div role="dialog" aria-label="البحث في الموقع" style="width:100%;max-width:760px;background:#FFFFFF;color:#1F2329;border-radius:20px;box-shadow:0 40px 90px rgba(0,0,0,.45);overflow:hidden">
+<div style="display:flex;align-items:center;gap:14px;padding:18px 24px;border-bottom:1px solid #EFE8DA">
+<svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1A8F78" stroke-width="1.8" stroke-linecap="round"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-3.5-3.5"></path></svg>
+<label style="flex:1;display:flex"><span style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">ابحث</span><input ref="{{searchRef}}" type="search" value="{{q}}" onChange="{{setQ}}" onKeyDown="{{searchKey}}" placeholder="اكتب أي شيء… حتى لو بإملاء خاطئ" style="all:unset;flex:1;font-family:inherit;font-size:20px;color:#1F2329;padding:8px 0"></label>
+<button type="button" onClick="{{closeSearch}}" aria-label="إغلاق البحث" style="all:unset;cursor:pointer;width:44px;height:44px;display:flex;align-items:center;justify-content:center;border-radius:50%;background:#F7F3EC;color:#4B5160;font-size:19px">✕</button>
+</div>
+<div style="max-height:440px;overflow-y:auto;padding:12px">
+<sc-if value="{{hasCorrection}}" hint-placeholder-val="{{false}}"><p style="margin:6px 12px 10px;font-size:16px;color:#4B5160">هل تقصد: <button type="button" onClick="{{applyCorrection}}" style="all:unset;cursor:pointer;color:#B5600F;font-weight:700;text-decoration:underline">{{correction}}</button>؟</p></sc-if>
+<sc-for list="{{results}}" as="r" hint-placeholder-count="4">
+<a href="{{r.href}}" onClick="{{closeSearch}}" class="sug" style="display:flex;align-items:center;gap:16px;padding:14px 12px;border-radius:14px">
+<span style="width:42px;height:42px;border-radius:12px;background:{{r.tint}};display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:700;color:#1F2329;flex-shrink:0">{{r.badge}}</span>
+<span style="flex:1;display:flex;flex-direction:column;gap:2px"><span style="font-size:18px;font-weight:600">{{r.title}}</span><span style="font-size:15px;color:#4B5160">{{r.sub}}</span></span><span aria-hidden="true" style="color:#C9BFA9">←</span>
+</a>
+</sc-for>
+<sc-if value="{{noResults}}" hint-placeholder-val="{{false}}"><div style="padding:20px 12px;display:flex;flex-direction:column;gap:10px"><span style="font-size:17px">ما لقينا نتيجة مطابقة لـ «{{q}}».</span><a href="{{waQ}}" style="color:#B5600F;font-weight:700">اسأل فريقنا مباشرة عبر واتساب ←</a></div></sc-if>
+<sc-if value="{{showPopular}}" hint-placeholder-val="{{true}}"><div style="padding:10px 12px 14px;display:flex;flex-direction:column;gap:12px"><span class="en" style="font-size:13px;letter-spacing:.2em;color:#4B5160">POPULAR · <span style="letter-spacing:0;font-family:\'IBM Plex Sans Arabic\',sans-serif">الأكثر بحثاً</span></span><div style="display:flex;flex-wrap:wrap;justify-content:center;gap:8px"><sc-for list="{{popular}}" as="p" hint-placeholder-count="6"><button type="button" onClick="{{p.pick}}" style="all:unset;cursor:pointer;background:#F7F3EC;border-radius:999px;padding:9px 16px;font-size:16px">{{p.label}}</button></sc-for></div></div></sc-if>
+</div>
+</div>
+</div>
+</sc-if>
+
+<!-- ALL WORKS PAGES -->
+<sc-if value="{{pageOpen}}" hint-placeholder-val="{{false}}">
+<div role="dialog" aria-label="{{pageTitle}}" style="position:fixed;inset:0;z-index:45;background:#FBF8F2;overflow-y:auto;color:#2E333B">
+<div style="position:sticky;top:0;z-index:2;background:#6B7280;border-bottom:3px solid #F28C28;color:#FFFFFF">
+<div class="wrap" style="display:flex;align-items:center;justify-content:space-between;gap:16px;height:76px">
+<button type="button" onClick="{{closePage}}" style="all:unset;cursor:pointer;display:flex;align-items:center;gap:10px;font-weight:700;font-size:16px;padding:10px 18px;border:1.5px solid rgba(255,255,255,.6);border-radius:999px">→ الرئيسية</button>
+<span style="font-size:20px;font-weight:700">{{pageTitle}}</span>
+<span style="width:110px"></span>
+</div>
+</div>
+<div class="wrap" style="padding-top:48px;padding-bottom:80px;display:flex;flex-direction:column;gap:28px;text-align:center">
+<sc-if value="{{pageGallery}}" hint-placeholder-val="{{false}}">
+<p style="margin:0;color:#4B5160;font-size:17px">{{galleryCount}} صورة من مشاريعنا. اضغط على أي صورة لتكبيرها.</p>
+<div style="columns:4 220px;column-gap:14px">
+<sc-for list="{{gallery}}" as="g" hint-placeholder-count="12"><button type="button" onClick="{{g.open}}" aria-label="عرض الصورة" style="all:unset;cursor:zoom-in;display:block;margin-bottom:14px;overflow:hidden;border-radius:18px;break-inside:avoid"><img src="{{g.src}}" alt="" loading="lazy" style="width:100%;display:block"></button></sc-for>
+</div>
+</sc-if>
+<sc-if value="{{pageProjects}}" hint-placeholder-val="{{false}}">
+<div class="cgrid twop" style="--b:270px;display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:24px">
+<sc-for list="{{allProjects}}" as="p" hint-placeholder-count="6">
+<button type="button" onClick="{{p.open}}" style="all:unset;cursor:pointer;display:flex;flex-direction:column;gap:10px;text-align:center">
+<div style="overflow:hidden;border-radius:22px"><img src="{{p.cover}}" alt="{{p.name}}" loading="lazy" style="width:100%;aspect-ratio:1 / 1;object-fit:cover;display:block"></div>
+<span style="font-size:19px;font-weight:700">{{p.name}}</span>
+<span style="font-size:15px;color:#4B5160">{{p.cat}} · {{p.place}}</span>
+</button>
+</sc-for>
+</div>
+</sc-if>
+</div>
+</div>
+</sc-if>
+
+<!-- LIGHTBOX -->
+<sc-if value="{{lbOpen}}" hint-placeholder-val="{{false}}">
+<div role="dialog" aria-label="معرض الصور" style="position:fixed;inset:0;z-index:55;background:rgba(30,34,40,.96);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;padding:20px;box-sizing:border-box;color:#FFFFFF">
+<div style="width:100%;max-width:1200px;display:flex;justify-content:space-between;align-items:center"><span style="font-size:19px;font-weight:500">{{lbTitle}}</span><span class="en" style="font-size:15px;color:#B4B9C2">{{lbPos}}</span><button type="button" onClick="{{lbClose}}" aria-label="إغلاق" style="all:unset;cursor:pointer;width:44px;height:44px;display:flex;align-items:center;justify-content:center;border:1px solid #454B55;font-size:19px">✕</button></div>
+<div style="position:relative;width:100%;max-width:1200px;flex:1;min-height:0;display:flex;align-items:center;justify-content:center">
+<img src="{{lbSrc}}" alt="{{lbTitle}}" style="max-width:100%;max-height:72vh;object-fit:contain;display:block">
+<button type="button" onClick="{{lbNext}}" aria-label="الصورة التالية" style="all:unset;cursor:pointer;position:absolute;left:0;top:50%;margin-top:-26px;width:52px;height:52px;display:flex;align-items:center;justify-content:center;background:rgba(46,51,59,.8);border:1px solid #454B55;font-size:22px">‹</button>
+<button type="button" onClick="{{lbPrev}}" aria-label="الصورة السابقة" style="all:unset;cursor:pointer;position:absolute;right:0;top:50%;margin-top:-26px;width:52px;height:52px;display:flex;align-items:center;justify-content:center;background:rgba(46,51,59,.8);border:1px solid #454B55;font-size:22px">›</button>
+</div>
+<div style="display:flex;gap:8px;overflow-x:auto;max-width:1200px;width:100%;padding-bottom:4px"><sc-for list="{{lbThumbs}}" as="t" hint-placeholder-count="6"><button type="button" onClick="{{t.pick}}" aria-label="صورة" style="{{t.style}}"><img src="{{t.src}}" alt="" style="width:100%;height:100%;object-fit:cover;display:block"></button></sc-for></div>
+</div>
+</sc-if>
+
+<!-- HERO -->
+<section id="top" style="color:#FFFFFF;position:relative;height:880px;background:#2E333B;overflow:hidden">
+<video key="{{heroKey}}" src="{{heroSrc}}" poster="{{heroPoster}}" autoplay="" muted="" playsinline="" onEnded="{{heroNext}}" aria-hidden="true" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover"></video>
+<div aria-hidden="true" style="position:absolute;inset:0;background:linear-gradient(270deg,rgba(38,42,49,.88) 0%,rgba(38,42,49,.62) 40%,rgba(26,188,156,.18) 100%)"></div>
+<div aria-hidden="true" style="position:absolute;inset:0;background:radial-gradient(60% 70% at 10% 90%,rgba(26,188,156,.38) 0%,rgba(26,188,156,0) 60%),radial-gradient(40% 50% at 95% 5%,rgba(242,140,40,.25) 0%,rgba(242,140,40,0) 60%)"></div>
+<div aria-hidden="true" style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(38,42,49,.5) 0%,rgba(38,42,49,0) 28%,rgba(38,42,49,0) 72%,rgba(38,42,49,.7) 100%)"></div>
+<img src="/_blob/8b40bb12025c9da99bd8d0f1050f17eb" alt="" aria-hidden="true" style="position:absolute;left:-90px;top:50%;width:560px;height:auto;transform:translateY(-50%) rotate(-12deg);opacity:.13;filter:brightness(0) invert(1);pointer-events:none">
+<div aria-hidden="true" style="position:absolute;bottom:34px;left:48px;display:flex;gap:8px;z-index:2"><sc-for list="{{heroDots}}" as="d" hint-placeholder-count="3"><span style="{{d.style}}"></span></sc-for></div>
+<div class="wrap" style="position:relative;height:100%;display:flex;flex-direction:column;justify-content:center;gap:26px;pointer-events:none">
+<div style="max-width:640px;display:flex;flex-direction:column;gap:24px;pointer-events:auto">
+<span style="font-size:17px;font-weight:500;color:#C9CDD3">{{greeting}}، أهلاً بك في أكوا زين</span>
+<span class="eb">Luxury Aquatic Engineering</span>
+<h1 style="margin:0;font-size:80px;line-height:1.1;font-weight:500">هندسة المياه<br><span style="font-weight:600">بإتقان</span></h1>
+<p style="margin:0;font-size:19px;line-height:1.95;font-weight:500;color:#C9CDD3">مسابح وجاكوزي ونافورات ومرافق سبا لمن يطلب الكمال، بخبرة تتجاوز عشرين عاماً من الشركة الأم «نيو بول».</p>
+<div style="display:flex;gap:16px;flex-wrap:wrap;margin-top:6px">
+<a href="#contact" style="background:#F28C28;color:#2E333B;font-weight:600;font-weight:700;font-size:16px;letter-spacing:0;padding:17px 34px;border-radius:999px">ابدأ مشروعك</a>
+<a href="#projects" style="display:flex;align-items:center;gap:10px;font-size:17px;font-weight:700;color:#FFFFFF;padding:16px 30px;border:1.5px solid rgba(255,255,255,.85);border-radius:999px;background:rgba(255,255,255,.14);backdrop-filter:blur(6px)"><span>شاهد مشاريعنا</span><span aria-hidden="true">←</span></a>
+</div>
+</div>
+</div>
+<div class="en" aria-hidden="true" style="position:absolute;bottom:34px;right:48px;font-size:13px;letter-spacing:.35em;color:#A3A9B3">SCROLL ↓</div>
+</section>
+
+<!-- STATS -->
+<section style="background:#FBF8F2;border-bottom:1px solid #D9CDB4">
+<div class="wrap stats" style="text-align:center;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:0;padding-top:56px;padding-bottom:56px">
+<div style="display:flex;flex-direction:column;align-items:center;gap:6px;text-align:center"><span class="en" style="font-size:54px;font-weight:500">{{c1}}+</span><span style="font-size:16px;color:#4B5160">مشروع منجز</span></div>
+<div style="display:flex;flex-direction:column;align-items:center;gap:6px;text-align:center;border-right:1px solid #D9CDB4"><span class="en" style="font-size:54px;font-weight:500">{{c2}}+</span><span style="font-size:16px;color:#4B5160">عاماً من الخبرة</span></div>
+<div style="display:flex;flex-direction:column;align-items:center;gap:6px;text-align:center;border-right:1px solid #D9CDB4"><span class="en" style="font-size:54px;font-weight:500">21</span><span style="font-size:16px;color:#4B5160">شريكاً عالمياً · 3 حصرية</span></div>
+<div style="display:flex;flex-direction:column;align-items:center;gap:6px;text-align:center;border-right:1px solid #D9CDB4"><span class="en" style="font-size:54px;font-weight:500">ISO</span><span style="font-size:16px;color:#4B5160">9001 · 14001 · 45001</span></div>
+</div>
+</section>
+
+<!-- FILM -->
+<section style="padding:110px 0;background:#F3ECDF;color:#2E333B">
+<div class="wrap" style="text-align:center;display:flex;flex-direction:column;gap:34px">
+<div style="display:flex;flex-direction:column;justify-content:center;align-items:center;gap:20px">
+<div style="display:flex;flex-direction:column;gap:14px"><span class="eb">In Motion</span><h2 style="margin:0;font-size:46px;font-weight:500">أعمالنا بالحركة</h2></div>
+<div role="tablist" aria-label="اختر الفيلم" style="display:flex;gap:24px;flex-wrap:wrap"><sc-for list="{{reels}}" as="r" hint-placeholder-count="4"><button type="button" role="tab" aria-selected="{{r.on}}" onClick="{{r.pick}}" style="{{r.style}}">{{r.label}}</button></sc-for></div>
+</div>
+<div style="position:relative;width:100%;aspect-ratio:16 / 9;overflow:hidden;border-radius:28px;background:#FFFFFF"><video src="{{reelSrc}}" poster="{{reelPoster}}" autoplay="" muted="" loop="" playsinline="" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover"></video></div>
+</div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" style="padding:140px 0 60px;text-align:center">
+<div class="wrap" style="text-align:center;display:flex;flex-direction:column;align-items:center;gap:26px">
+<span aria-hidden="true" style="width:56px;height:1px;background:#1ABC9C"></span>
+<h2 style="margin:0;font-size:56px;line-height:1.3;font-weight:500">متخصصون في المشاريع الفاخرة</h2>
+<span class="eb" style="color:#4B5160">Specialists in Luxury Projects</span>
+<p style="margin:0;max-width:760px;font-size:19px;line-height:2;font-weight:500;color:#4B5160">أكوا زين هي الفصل الجديد من «نيو بول»: نصمم ونبني ونصون المسابح والجاكوزي والنافورات ومرافق السبا والبخار والساونا، لجهات حكومية وفنادق ومنتجعات وقصور تتوقع الكمال.</p>
+<div class="cgrid two" style="--b:220px;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;width:100%;margin-top:30px;text-align:center">
+<div style="background:#FFFFFF;border:1px solid #E5DAC4;padding:30px;border-radius:22px;overflow:hidden;display:flex;flex-direction:column;align-items:center;gap:10px"><span class="en" style="font-size:14px;color:#1ABC9C">01</span><h3 style="margin:0;font-size:20px;font-weight:600">أفكار إبداعية</h3><p style="margin:0;font-size:16px;line-height:1.8;color:#4B5160">حلول تنطلق من طبيعة كل موقع واستخدامه.</p></div>
+<div style="background:#FFFFFF;border:1px solid #E5DAC4;padding:30px;border-radius:22px;overflow:hidden;display:flex;flex-direction:column;align-items:center;gap:10px"><span class="en" style="font-size:14px;color:#1ABC9C">02</span><h3 style="margin:0;font-size:20px;font-weight:600">تصاميم تناسب كل مشروع</h3><p style="margin:0;font-size:16px;line-height:1.8;color:#4B5160">تعكس طابع المكان واحتياجات مستخدميه.</p></div>
+<div style="background:#FFFFFF;border:1px solid #E5DAC4;padding:30px;border-radius:22px;overflow:hidden;display:flex;flex-direction:column;align-items:center;gap:10px"><span class="en" style="font-size:14px;color:#1ABC9C">03</span><h3 style="margin:0;font-size:20px;font-weight:600">تنفيذ هندسي عالي الجودة</h3><p style="margin:0;font-size:16px;line-height:1.8;color:#4B5160">دقة تدعم الأداء على المدى الطويل.</p></div>
+<div style="background:#FFFFFF;border:1px solid #E5DAC4;padding:30px;border-radius:22px;overflow:hidden;display:flex;flex-direction:column;align-items:center;gap:10px"><span class="en" style="font-size:14px;color:#1ABC9C">04</span><h3 style="margin:0;font-size:20px;font-weight:600">كفاءة التكلفة</h3><p style="margin:0;font-size:16px;line-height:1.8;color:#4B5160">توازن بين الجودة وتكلفة الإنشاء والتشغيل.</p></div>
+</div>
+<p style="margin:10px 0 0;max-width:760px;font-size:17px;line-height:2;font-weight:500;color:#4B5160">ينضم مهندسونا من الفكرة الأولى، أو يتسلّمون مخططاً قائماً ويقودونه حتى التشغيل والصيانة: فريق واحد مسؤول عن المنظومة كاملة.</p>
+</div>
+</section>
+
+<!-- SERVICES: ALTERNATING ROWS -->
+<section id="services" style="padding:60px 0 120px">
+<div class="wrap" style="text-align:center;display:flex;flex-direction:column;gap:110px">
+
+<div id="svc-2" class="hov" style="display:flex;flex-wrap:wrap;gap:64px;align-items:center"><span id="svc-1"></span>
+<div style="flex:1 1 440px;overflow:hidden;border-radius:28px"><img class="bw" src="/_blob/bff61cebe3f1113f8d28f0634de349bb" alt="مسبح سكني فاخر" loading="lazy" style="width:100%;aspect-ratio:4 / 3;object-fit:cover;display:block"></div>
+<div style="flex:1 1 460px;display:flex;flex-direction:column;align-items:center;gap:18px">
+<span class="eb" style="color:#13866F"><span style="letter-spacing:0;font-family:'IBM Plex Sans Arabic',sans-serif;font-size:15px;font-weight:700;text-transform:none">تصميم حسب الطلب</span></span>
+<h3 style="margin:0;font-size:44px;font-weight:500;line-height:1.25">هندسة المياه</h3>
+<span class="en" style="font-size:15px;letter-spacing:.25em;color:#4B5160">ARCHITECTURE OF WATER · <span style="letter-spacing:0;font-family:\'IBM Plex Sans Arabic\',sans-serif">مسابح خاصة وفندقية</span></span>
+<p style="margin:0;font-size:17px;line-height:2;font-weight:500;color:#4B5160">من الفكرة المعمارية حتى أول غطسة: نجمع الرؤية التصميمية مع الحسابات الإنشائية والهيدروليكية الدقيقة، ليكون المسبح جميلاً بقدر ما هو متين.</p>
+<span style="font-size:15px;font-weight:700;letter-spacing:0;margin-top:6px">قدرات أساسية</span>
+<ul class="pills">
+<li>مسابح القصور والمجمعات السكنية</li><li>مسابح الفنادق: سطح، فناء، منتجع</li><li>مسابح داخلية وإنفينيتي وعاكسة</li><li>خط الماء والإضاءة وتشطيبات المحيط</li><li>غرف معدات هادئة وتشغيل يومي بسيط</li><li>مخططات هيدروليكية وكهروميكانيكية</li>
+</ul>
+<div class="acts"><a class="btn-s" href="#contact">اطلب عرض سعر</a><a class="btn-o" href="#studio">صمّم مسبحك</a></div>
+</div>
+</div>
+
+<div id="svc-4" class="hov" style="display:flex;flex-wrap:wrap-reverse;flex-direction:row-reverse;gap:64px;align-items:center">
+<div style="flex:1 1 440px;overflow:hidden;border-radius:28px"><img class="bw" src="/_blob/61c32f34891ea7bd06c35a1cb1e65b8a" alt="جناح سبا وعافية" loading="lazy" style="width:100%;aspect-ratio:4 / 3;object-fit:cover;display:block"></div>
+<div style="flex:1 1 460px;display:flex;flex-direction:column;align-items:center;gap:18px">
+<span class="eb" style="color:#13866F"><span style="letter-spacing:0;font-family:'IBM Plex Sans Arabic',sans-serif;font-size:15px;font-weight:700;text-transform:none">العافية والاستجمام</span></span>
+<h3 style="margin:0;font-size:44px;font-weight:500;line-height:1.25">عمارة العافية</h3>
+<span class="en" style="font-size:15px;letter-spacing:.25em;color:#4B5160">ARCHITECTURE OF WELLBEING · <span style="letter-spacing:0;font-family:\'IBM Plex Sans Arabic\',sans-serif">سبا وجاكوزي</span></span>
+<p style="margin:0;font-size:17px;line-height:2;font-weight:500;color:#4B5160">مرافق عافية تُنفَّذ كحزمة واحدة مع المسبح: ساونا وبخار وحمام مغربي وجاكوزي، ومسابح علاجية بتحكم دقيق في الحرارة، بأنظمة عالمية من Tylö وFinnleo.</p>
+<span style="font-size:15px;font-weight:700;letter-spacing:0;margin-top:6px">قدرات أساسية</span>
+<ul class="pills">
+<li>ساونا خشب وحجر ملحي</li><li>غرف بخار وحمام مغربي</li><li>جاكوزي ساخن وبارد</li><li>مسابح علاجية للمستشفيات ومراكز التأهيل</li><li>تحكم دقيق في حرارة الماء ومداخل ميسّرة</li><li>تهوية وتصريف وتحكم لكل غرفة</li>
+</ul>
+<div class="acts"><a class="btn-s" href="#contact">اطلب عرض سعر</a><a class="btn-o" href="#projects">شاهد المشاريع</a></div>
+</div>
+</div>
+
+<div id="svc-3" class="hov" style="display:flex;flex-wrap:wrap;gap:64px;align-items:center">
+<div style="flex:1 1 440px;overflow:hidden;border-radius:28px"><img class="bw" src="/_blob/dc2ae5fa767a15e4fe5dc8d5aa5eaf72" alt="نافورة ومعلم مائي" loading="lazy" style="width:100%;aspect-ratio:4 / 3;object-fit:cover;display:block"></div>
+<div style="flex:1 1 460px;display:flex;flex-direction:column;align-items:center;gap:18px">
+<span class="eb" style="color:#13866F"><span style="letter-spacing:0;font-family:'IBM Plex Sans Arabic',sans-serif;font-size:15px;font-weight:700;text-transform:none">المعالم المائية</span></span>
+<h3 style="margin:0;font-size:44px;font-weight:500;line-height:1.25">النافورات والواجهات</h3>
+<span class="en" style="font-size:15px;letter-spacing:.25em;color:#4B5160">FOUNTAINS &amp; LANDMARKS · <span style="letter-spacing:0;font-family:\'IBM Plex Sans Arabic\',sans-serif">بالشراكة مع</span> Oase</span>
+<p style="margin:0;font-size:17px;line-height:2;font-weight:500;color:#4B5160">نافورات وشلالات تصنع هوية المكان في الساحات والمولات والمكاتب والقصور، بمنظومة متكاملة من المضخات والفوهات والإضاءة والتحكم.</p>
+<span style="font-size:15px;font-weight:700;letter-spacing:0;margin-top:6px">قدرات أساسية</span>
+<ul class="pills">
+<li>نافورات راقصة للمجمعات والساحات</li><li>ستائر وجدران مائية</li><li>شلالات وبرك زينة</li><li>مضخات وفوهات وإضاءة وتحكم متكامل</li>
+</ul>
+<div class="acts"><a class="btn-s" href="#contact">اطلب عرض سعر</a><a class="btn-o" href="#projects">شاهد المشاريع</a></div>
+</div>
+</div>
+
+<div id="svc-0" class="hov" style="display:flex;flex-wrap:wrap-reverse;flex-direction:row-reverse;gap:64px;align-items:center"><span id="svc-5"></span>
+<div style="flex:1 1 440px;overflow:hidden;border-radius:28px"><img class="bw" src="/_blob/a12f0c79d0d1ee2a9e884bf4b2ab6b8e" alt="مسبح أولمبي" loading="lazy" style="width:100%;aspect-ratio:4 / 3;object-fit:cover;display:block"></div>
+<div style="flex:1 1 460px;display:flex;flex-direction:column;align-items:center;gap:18px">
+<span class="eb" style="color:#13866F"><span style="letter-spacing:0;font-family:'IBM Plex Sans Arabic',sans-serif;font-size:15px;font-weight:700;text-transform:none">المشاريع الكبرى والرعاية</span></span>
+<h3 style="margin:0;font-size:44px;font-weight:500;line-height:1.25">المسابح العامة والصيانة</h3>
+<span class="en" style="font-size:15px;letter-spacing:.25em;color:#4B5160">PUBLIC POOLS &amp; CARE · <span style="letter-spacing:0;font-family:\'IBM Plex Sans Arabic\',sans-serif">حكومي ورياضي</span></span>
+<p style="margin:0;font-size:17px;line-height:2;font-weight:500;color:#4B5160">مسابح أولمبية للتدريب والبطولات طوال العام، وحدائق ألعاب مائية مصممة لأوقات الذروة، وعقود صيانة دورية وترميم تحافظ على جودة الماء والمعدات لسنوات.</p>
+<span style="font-size:15px;font-weight:700;letter-spacing:0;margin-top:6px">قدرات أساسية</span>
+<ul class="pills">
+<li>مسابح أولمبية بمقاسات ومعالجة دولية</li><li>حدائق ألعاب مائية مع Polin Waterparks</li><li>زحاليق ومناطق رذاذ وأحواض أمواج</li><li>زيارات تنظيف وفحص مياه مجدولة</li><li>صيانة الفلاتر والمضخات والجرعات الكيميائية</li><li>ترميم وإصلاح وتحديث وقطع غيار</li>
+</ul>
+<div class="acts"><a class="btn-s" href="#contact">اطلب عرض سعر</a><a class="btn-o" href="#projects">شاهد المشاريع</a></div>
+</div>
+</div>
+
+<div style="display:flex;flex-direction:column;gap:28px"><div style="display:flex;flex-direction:column;align-items:center;gap:14px;text-align:center"><h2 style="margin:0;font-size:42px;font-weight:500">خدمات متخصصة</h2><span class="eb" style="color:#4B5160">Construction · Renovation · Maintenance</span></div><div class="cgrid" style="--b:300px;display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px"><div class="hov" style="background:#FFFFFF;border:1px solid #D9CDB4;display:flex;flex-direction:column;border-radius:22px;overflow:hidden;"><div style="overflow:hidden;border-radius:22px"><img class="bw" src="/_blob/5d5e81a5cffdac53b033fba937f2b8d8" alt="إنشاء المسابح" loading="lazy" style="width:100%;aspect-ratio:16 / 10;object-fit:cover;display:block"></div><div style="padding:28px;display:flex;flex-direction:column;align-items:center;text-align:center;gap:14px;flex:1"><span class="en" style="font-size:13px;letter-spacing:.28em;color:#13866F">CONSTRUCTION</span><h3 style="margin:0;font-size:24px;font-weight:600">إنشاء المسابح</h3><ul class="pills"><li>فندقية، تجارية، أولمبية، سكنية، داخلية وإنفينيتي، علاجية</li><li>التصميم والمخططات والتنسيق مع المعماري</li><li>الأعمال المدنية والإنشائية والعزل المائي</li><li>الترشيح والمضخات ومعالجة المياه</li><li>التسخين بالمضخات الحرارية والطاقة الشمسية</li><li>الكهرباء والإضاءة وأنظمة التحكم</li><li>التبليط والفسيفساء والتشطيبات</li><li>الاختبار والموازنة والتشغيل والتسليم</li></ul><a class="btn-s" href="#contact" style="margin-top:auto">اطلب الخدمة</a></div></div><div class="hov" style="background:#FFFFFF;border:1px solid #D9CDB4;display:flex;flex-direction:column;border-radius:22px;overflow:hidden;"><div style="overflow:hidden;border-radius:22px"><img class="bw" src="/_blob/f5388b9d72d9d8f0365fd7f74be07911" alt="ترميم المسابح وإصلاحها" loading="lazy" style="width:100%;aspect-ratio:16 / 10;object-fit:cover;display:block"></div><div style="padding:28px;display:flex;flex-direction:column;align-items:center;text-align:center;gap:14px;flex:1"><span class="en" style="font-size:13px;letter-spacing:.28em;color:#13866F">RENOVATION</span><h3 style="margin:0;font-size:24px;font-weight:600">ترميم المسابح وإصلاحها</h3><ul class="pills"><li>نعالج: التسربات، تشقق البلاط وتفككه، ضعف العزل</li><li>نعالج: المياه العكرة وارتفاع تكلفة الطاقة والكيماويات</li><li>نعالج: المعدات القديمة المتعطلة أو المزعجة</li><li>معاينة الهيكل والتشطيبات والمعدات</li><li>عرض بنطاق عمل واضح وخيارات للتطوير</li><li>تنفيذ الإصلاحات والتشطيبات والمعدات</li><li>اختبار التسرب والضغط وجودة المياه</li><li>عقد صيانة دورية اختياري</li></ul><a class="btn-s" href="#contact" style="margin-top:auto">اطلب الخدمة</a></div></div><div class="hov" style="background:#FFFFFF;border:1px solid #D9CDB4;display:flex;flex-direction:column;border-radius:22px;overflow:hidden;"><div style="overflow:hidden;border-radius:22px"><img class="bw" src="/_blob/ad9aa8ad18c6800c37b1c020c406a432" alt="عقود صيانة المسابح" loading="lazy" style="width:100%;aspect-ratio:16 / 10;object-fit:cover;display:block"></div><div style="padding:28px;display:flex;flex-direction:column;align-items:center;text-align:center;gap:14px;flex:1"><span class="en" style="font-size:13px;letter-spacing:.28em;color:#13866F">MAINTENANCE</span><h3 style="margin:0;font-size:24px;font-weight:600">عقود صيانة المسابح</h3><ul class="pills"><li>تنظيف السطح والجدران والأرضية</li><li>فحص المياه وضبط توازن الكيماويات</li><li>تنظيف الفلاتر وغسلها العكسي</li><li>فحص المضخات والتسخين وأنظمة الجرعات</li><li>فحص الإضاءة وأنظمة التحكم</li><li>الإبلاغ المبكر عن الأعطال وقطع الغيار</li><li>تشمل الجاكوزي والساونا والبخار والنافورات</li><li>مقترحات تحديث موفرة للطاقة</li></ul><a class="btn-s" href="#contact" style="margin-top:auto">اطلب الخدمة</a></div></div></div></div>
+<a class="btn-o" href="#contact" style="align-self:center">كل الخدمات</a>
+</div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" style="color:#2E333B;padding:120px 0;background:#F3ECDF">
+<div class="wrap" style="text-align:center;display:flex;flex-direction:column;gap:48px">
+<div style="display:flex;flex-direction:column;align-items:center;gap:22px;text-align:center">
+<span aria-hidden="true" style="width:56px;height:1px;background:#1ABC9C"></span>
+<h2 style="margin:0;font-size:56px;line-height:1.3;font-weight:500">أبرز مشاريعنا</h2>
+<span class="eb" style="color:#4B5160">Our Most Emblematic Projects</span>
+<span aria-hidden="true" style="width:56px;height:1px;background:#1ABC9C"></span>
+</div>
+<div role="tablist" aria-label="تصفية المشاريع" style="display:flex;gap:28px;justify-content:center;flex-wrap:wrap">
+<sc-for list="{{filters}}" as="f" hint-placeholder-count="4"><button type="button" role="tab" aria-selected="{{f.active}}" onClick="{{f.pick}}" style="{{f.style}}">{{f.label}}</button></sc-for>
+</div>
+<div class="cgrid twop" style="--b:270px;display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:24px">
+<sc-for list="{{projectsHome}}" as="p" hint-placeholder-count="6">
+<button type="button" onClick="{{p.open}}" class="hov" style="all:unset;cursor:pointer;display:flex;flex-direction:column;gap:12px">
+<div style="overflow:hidden;position:relative;border-radius:22px"><img class="bw" src="{{p.cover}}" alt="{{p.name}}" loading="lazy" style="width:100%;aspect-ratio:1 / 1;object-fit:cover;display:block"><span class="en" style="position:absolute;bottom:10px;left:10px;background:rgba(46,51,59,.8);color:#FFFFFF;font-size:13px;letter-spacing:.15em;padding:6px 10px">{{p.count}} PHOTOS</span></div>
+<span style="font-size:20px;font-weight:600">{{p.name}}</span>
+<span style="font-size:15px;color:#4B5160;margin-top:-6px">{{p.cat}} · {{p.place}} · <span class="en">{{p.year}}</span></span>
+<span style="font-size:15px;line-height:1.7;color:#4B5160">{{p.desc}}</span>
+</button>
+</sc-for>
+</div>
+<button type="button" class="btn-o" onClick="{{openAllProjects}}" style="align-self:center;cursor:pointer;font-family:inherit">عرض كل المشاريع</button>
+</div>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery" style="padding:110px 0">
+<div class="wrap" style="text-align:center;display:flex;flex-direction:column;gap:40px">
+<div style="display:flex;flex-direction:column;align-items:center;gap:18px;text-align:center"><span aria-hidden="true" style="width:56px;height:1px;background:#1ABC9C"></span><h2 style="margin:0;font-size:52px;font-weight:500">معرض الأعمال</h2><span class="eb" style="color:#13866F">Gallery</span></div>
+<div class="gcar" role="region" aria-label="معرض الأعمال، اسحب لرؤية المزيد">
+<sc-for list="{{galleryHome}}" as="g" hint-placeholder-count="12"><button type="button" onClick="{{g.open}}" aria-label="عرض الصورة" style="all:unset;cursor:zoom-in;display:block;overflow:hidden;border-radius:18px;scroll-snap-align:start"><img class="bw" src="{{g.src}}" alt="" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"></button></sc-for>
+</div>
+<button type="button" class="btn-o" onClick="{{openAllGallery}}" style="align-self:center;cursor:pointer;font-family:inherit">عرض كل الأعمال</button>
+</div>
+</section>
+
+<!-- STUDIO -->
+<section id="studio" style="padding:130px 0;background:#F3ECDF">
+<div class="wrap" style="text-align:center;display:flex;flex-direction:column;gap:48px">
+<div style="display:flex;flex-direction:column;align-items:center;gap:22px;text-align:center">
+<span aria-hidden="true" style="width:56px;height:1px;background:#1ABC9C"></span>
+<h2 style="margin:0;font-size:56px;line-height:1.3;font-weight:500">صمّم مسبحك</h2>
+<span class="eb" style="color:#4B5160">Design Your Pool · Aqua Zain Studio</span>
+<p style="margin:0;max-width:620px;font-size:17px;line-height:1.9;font-weight:500;color:#4B5160">اختر الشكل والتشطيب والإضافات، وشاهد تصميمك يتغير أمامك، ثم أرسله لمهندسينا ليعدّوا لك عرضاً خاصاً.</p>
+</div>
+<div style="display:flex;flex-wrap:wrap;gap:28px;align-items:stretch">
+<div style="flex:1.25 1 520px;border:1px solid #D9CDB4;border-radius:28px;background:#FFFFFF;padding:28px;border-radius:22px;overflow:hidden;display:flex;flex-direction:column;gap:20px">
+<svg role="img" aria-label="معاينة تصميم المسبح من أعلى" viewBox="0 0 560 380" style="width:100%;height:auto;display:block">
+<defs>
+<pattern id="tiles" width="14" height="14" patternUnits="userSpaceOnUse"><rect width="14" height="14" fill="{{pv.water}}"></rect><path d="M0 0H14V14" fill="none" stroke="rgba(255,255,255,.18)" stroke-width="1"></path></pattern>
+<radialGradient id="glow" cx="50%" cy="50%" r="60%"><stop offset="0%" stop-color="{{pv.glow}}" stop-opacity="{{pv.glowOp}}"></stop><stop offset="100%" stop-color="{{pv.glow}}" stop-opacity="0"></stop></radialGradient>
+</defs>
+<rect x="0" y="0" width="560" height="380" rx="22" fill="#D9CDB4"></rect>
+<rect x="18" y="18" width="524" height="344" fill="none" stroke="rgba(31,35,41,.12)" stroke-dasharray="4 6"></rect>
+<path d="{{pv.path}}" fill="url(#tiles)" stroke="{{pv.edge}}" stroke-width="10" stroke-linejoin="round"></path>
+<path d="{{pv.path}}" fill="url(#glow)"></path>
+<sc-if value="{{pv.infinity}}" hint-placeholder-val="{{false}}"><rect x="{{pv.infX}}" y="{{pv.infY}}" width="{{pv.infW}}" height="6" rx="3" fill="#1ABC9C"></rect></sc-if>
+<sc-if value="{{pv.jacuzzi}}" hint-placeholder-val="{{false}}"><circle cx="{{pv.jx}}" cy="{{pv.jy}}" r="38" fill="url(#tiles)" stroke="{{pv.edge}}" stroke-width="8"></circle><circle cx="{{pv.jx}}" cy="{{pv.jy}}" r="22" fill="none" stroke="rgba(255,255,255,.5)" stroke-dasharray="3 5"></circle></sc-if>
+<sc-if value="{{pv.waterfall}}" hint-placeholder-val="{{false}}"><rect x="{{pv.wfX}}" y="{{pv.wfY}}" width="90" height="14" rx="4" fill="#6B7280"></rect><path d="{{pv.wfPath}}" stroke="rgba(255,255,255,.7)" stroke-width="2" fill="none"></path></sc-if>
+<text x="540" y="360" text-anchor="end" font-family="Outfit" font-size="14" fill="#4B5160">{{pv.dims}}</text>
+</svg>
+<div class="cgrid" style="--b:150px;display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px">
+<div style="border:1px solid #D9CDB4;border-radius:18px;padding:16px 18px;display:flex;flex-direction:column;gap:4px"><span style="font-size:14px;color:#4B5160">الشكل والتشطيب</span><span style="font-size:17px">{{spec.look}}</span></div>
+<div style="border:1px solid #D9CDB4;border-radius:18px;padding:16px 18px;display:flex;flex-direction:column;gap:4px"><span style="font-size:14px;color:#4B5160">المساحة</span><span class="en" style="font-size:17px">{{spec.area}} m²</span></div>
+<div style="border:1px solid #D9CDB4;border-radius:18px;padding:16px 18px;display:flex;flex-direction:column;gap:4px"><span style="font-size:14px;color:#4B5160">الإضافات</span><span style="font-size:17px">{{spec.extras}}</span></div>
+</div>
+</div>
+<div style="flex:1 1 380px;display:flex;flex-direction:column;gap:26px">
+<div style="display:flex;flex-direction:column;gap:12px"><span style="font-size:16px;letter-spacing:0;color:#2E333B">01 · الشكل</span><div style="display:flex;flex-wrap:wrap;justify-content:center;gap:8px"><sc-for list="{{opts.shape}}" as="o" hint-placeholder-count="3"><button type="button" aria-pressed="{{o.on}}" onClick="{{o.pick}}" style="{{o.style}}">{{o.label}}</button></sc-for></div></div>
+<div style="display:flex;flex-direction:column;gap:12px"><span style="font-size:16px;letter-spacing:0;color:#2E333B">02 · التشطيب</span><div style="display:flex;flex-wrap:wrap;justify-content:center;gap:8px"><sc-for list="{{opts.finish}}" as="o" hint-placeholder-count="3"><button type="button" aria-pressed="{{o.on}}" onClick="{{o.pick}}" style="{{o.style}}">{{o.label}}</button></sc-for></div></div>
+<div style="display:flex;flex-direction:column;gap:12px"><span style="font-size:16px;letter-spacing:0;color:#2E333B">03 · الإضاءة</span><div style="display:flex;flex-wrap:wrap;justify-content:center;gap:8px"><sc-for list="{{opts.light}}" as="o" hint-placeholder-count="3"><button type="button" aria-pressed="{{o.on}}" onClick="{{o.pick}}" style="{{o.style}}">{{o.label}}</button></sc-for></div></div>
+<div style="display:flex;flex-direction:column;gap:10px"><span style="font-size:16px;letter-spacing:0;color:#2E333B">04 · المقاس</span>
+<label style="display:flex;align-items:center;gap:14px;font-size:16px;color:#4B5160"><span style="width:70px">الطول</span><input type="range" min="5" max="25" step="1" value="{{len}}" onChange="{{setLen}}" style="flex:1;accent-color:#1ABC9C"><span class="en" style="width:48px">{{len}} m</span></label>
+<label style="display:flex;align-items:center;gap:14px;font-size:16px;color:#4B5160"><span style="width:70px">العرض</span><input type="range" min="3" max="12" step="1" value="{{wid}}" onChange="{{setWid}}" style="flex:1;accent-color:#1ABC9C"><span class="en" style="width:48px">{{wid}} m</span></label>
+</div>
+<div style="display:flex;flex-direction:column;gap:12px"><span style="font-size:16px;letter-spacing:0;color:#2E333B">05 · إضافات</span><div style="display:flex;flex-wrap:wrap;justify-content:center;gap:8px"><sc-for list="{{opts.extras}}" as="o" hint-placeholder-count="3"><button type="button" aria-pressed="{{o.on}}" onClick="{{o.pick}}" style="{{o.style}}">{{o.label}}</button></sc-for></div></div>
+<a href="{{waStudio}}" style="align-self:center;background:#F28C28;color:#2E333B;font-weight:600;font-size:17px;padding:17px 32px;border-radius:999px">اطلب عرضاً خاصاً لهذا التصميم</a>
+</div>
+</div>
+</div>
+</section>
+
+<!-- ECO + PROCESS -->
+<section id="eco" style="color:#2E333B;padding:120px 0;background:#FBF8F2">
+<div class="wrap" style="text-align:center;display:flex;flex-direction:column;gap:90px">
+<div class="eco-split">
+<div class="eco-text">
+<span class="eb">Eco Select</span>
+<h2 style="margin:0;font-size:46px;line-height:1.3;font-weight:500">رفاهية أذكى،<br><span style="font-weight:600">واستهلاك أقل.</span></h2>
+<p style="margin:0;font-size:17px;line-height:2;font-weight:500;color:#4B5160">أنظمة موفرة للطاقة تحترم الماء والبيئة دون أن تتنازل عن الفخامة.</p>
+</div>
+<div class="eco-grid">
+<div style="background:#FFFFFF;border:1px solid #E2D6BF;padding:30px;border-radius:22px;overflow:hidden;display:flex;flex-direction:column;align-items:center;gap:8px"><span class="en" style="font-size:14px;color:#13866F">01</span><h3 style="margin:0;font-size:20px;font-weight:600">مضخات حرارية</h3><p style="margin:0;font-size:16px;line-height:1.8;color:#4B5160">تدفئة وتبريد للماء بكفاءة.</p></div>
+<div style="background:#FFFFFF;border:1px solid #E2D6BF;padding:30px;border-radius:22px;overflow:hidden;display:flex;flex-direction:column;align-items:center;gap:8px"><span class="en" style="font-size:14px;color:#13866F">02</span><h3 style="margin:0;font-size:20px;font-weight:600">تسخين شمسي</h3><p style="margin:0;font-size:16px;line-height:1.8;color:#4B5160">طاقة نظيفة من شمس المملكة.</p></div>
+<div style="background:#FFFFFF;border:1px solid #E2D6BF;padding:30px;border-radius:22px;overflow:hidden;display:flex;flex-direction:column;align-items:center;gap:8px"><span class="en" style="font-size:14px;color:#13866F">03</span><h3 style="margin:0;font-size:20px;font-weight:600">إضاءة LED</h3><p style="margin:0;font-size:16px;line-height:1.8;color:#4B5160">أجواء ليلية باستهلاك أقل.</p></div>
+<div style="background:#FFFFFF;border:1px solid #E2D6BF;padding:30px;border-radius:22px;overflow:hidden;display:flex;flex-direction:column;align-items:center;gap:8px"><span class="en" style="font-size:14px;color:#13866F">04</span><h3 style="margin:0;font-size:20px;font-weight:600">UV-C وأوزون</h3><p style="margin:0;font-size:16px;line-height:1.8;color:#4B5160">وحدات HR UV-C بانعكاس حتى 95%، وأوزون لتقليل الكلور.</p></div>
+</div>
+</div>
+<div style="display:flex;flex-direction:column;gap:40px">
+<div style="display:flex;flex-direction:column;align-items:center;gap:18px;text-align:center"><h2 style="margin:0;font-size:46px;font-weight:500">من الفكرة إلى أول غطسة</h2><span class="eb" style="color:#4B5160">Our Process</span></div>
+<div class="cgrid two" style="--b:170px;display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:0;border-top:1px solid #E2D6BF">
+<div style="padding:28px 10px 0;display:flex;flex-direction:column;align-items:center;gap:10px"><span class="en" style="font-size:44px;font-weight:500;color:#F28C28">01</span><h3 style="margin:0;font-size:20px;font-weight:600">التصميم والهندسة</h3><p style="margin:0;font-size:16px;line-height:1.8;color:#4B5160">دراسة الموقع والاستخدام ومخططات الأنظمة.</p></div>
+<div style="padding:28px 10px 0;display:flex;flex-direction:column;align-items:center;gap:10px"><span class="en" style="font-size:44px;font-weight:500;color:#F28C28">02</span><h3 style="margin:0;font-size:20px;font-weight:600">الهيدروليك</h3><p style="margin:0;font-size:16px;line-height:1.8;color:#4B5160">حسابات التدفق والضخ والتوزيع.</p></div>
+<div style="padding:28px 10px 0;display:flex;flex-direction:column;align-items:center;gap:10px"><span class="en" style="font-size:44px;font-weight:500;color:#F28C28">03</span><h3 style="margin:0;font-size:20px;font-weight:600">الترشيح والمعالجة</h3><p style="margin:0;font-size:16px;line-height:1.8;color:#4B5160">UV-C وأوزون وجرعات دقيقة.</p></div>
+<div style="padding:28px 10px 0;display:flex;flex-direction:column;align-items:center;gap:10px"><span class="en" style="font-size:44px;font-weight:500;color:#F28C28">04</span><h3 style="margin:0;font-size:20px;font-weight:600">التركيب</h3><p style="margin:0;font-size:16px;line-height:1.8;color:#4B5160">فرق ميدانية بإشراف هندسي.</p></div>
+<div style="padding:28px 10px 0;display:flex;flex-direction:column;align-items:center;gap:10px"><span class="en" style="font-size:44px;font-weight:500;color:#F28C28">05</span><h3 style="margin:0;font-size:20px;font-weight:600">الاختبار والتشغيل</h3><p style="margin:0;font-size:16px;line-height:1.8;color:#4B5160">تشغيل كامل قبل التسليم.</p></div>
+<div style="padding:28px 10px 0;display:flex;flex-direction:column;align-items:center;gap:10px"><span class="en" style="font-size:44px;font-weight:500;color:#F28C28">06</span><h3 style="margin:0;font-size:20px;font-weight:600">الصيانة والتحديث</h3><p style="margin:0;font-size:16px;line-height:1.8;color:#4B5160">عقود دورية وقطع غيار.</p></div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- TENDERS -->
+<section id="tenders" style="color:#2E333B;padding:120px 0;background:#E8DCC4">
+<div class="wrap" style="text-align:center;display:flex;flex-direction:column;align-items:center;gap:40px">
+<div style="flex:none;width:100%;display:flex;flex-direction:column;align-items:center;gap:18px;max-width:760px">
+<span class="eb">Tender Suite</span>
+<h2 style="margin:0;font-size:46px;line-height:1.3;font-weight:500">جناح المناقصات</h2>
+<p style="margin:0;font-size:17px;line-height:2;font-weight:500;color:#4B5160">للجهات الحكومية والمطورين والاستشاريين: ملفاتنا الرسمية جاهزة للتحميل، ومهندس مختص يرد على استفساراتكم.</p>
+<a href="{{waTender}}" style="align-self:center;border:1px solid #1ABC9C;font-size:16px;padding:15px 28px;margin-top:8px">اطلب ملف تأهيل مخصص</a>
+</div>
+<div style="width:100%;max-width:820px;display:flex;flex-direction:column">
+<a href="#" style="display:flex;align-items:center;gap:20px;padding:20px 26px;margin-top:10px;border:1px solid #E2D6BF;background:#FFFFFF;border-radius:999px;text-align:right"><span class="en" style="font-size:14px;color:#13866F;width:30px">01</span><span style="flex:1;font-size:19px;font-weight:500">ملف الشركة 2026</span><span class="en" style="font-size:14px;color:#4B5160">PDF ↓</span></a>
+<a href="#" style="display:flex;align-items:center;gap:20px;padding:20px 26px;margin-top:10px;border:1px solid #E2D6BF;background:#FFFFFF;border-radius:999px;text-align:right"><span class="en" style="font-size:14px;color:#13866F;width:30px">02</span><span style="flex:1;font-size:19px;font-weight:500">ملف التأهيل المسبق</span><span class="en" style="font-size:14px;color:#4B5160">PDF ↓</span></a>
+<a href="#" style="display:flex;align-items:center;gap:20px;padding:20px 26px;margin-top:10px;border:1px solid #E2D6BF;background:#FFFFFF;border-radius:999px;text-align:right"><span class="en" style="font-size:14px;color:#13866F;width:30px">03</span><span style="flex:1;font-size:19px;font-weight:500">شهادات ISO 9001 · 14001 · 45001</span><span class="en" style="font-size:14px;color:#4B5160">PDF ↓</span></a>
+<a href="#" style="display:flex;align-items:center;gap:20px;padding:20px 26px;margin-top:10px;border:1px solid #E2D6BF;background:#FFFFFF;border-radius:999px;text-align:right"><span class="en" style="font-size:14px;color:#13866F;width:30px">04</span><span style="flex:1;font-size:19px;font-weight:500">قائمة المشاريع الحكومية المنفذة</span><span class="en" style="font-size:14px;color:#4B5160">PDF ↓</span></a>
+<a href="#" style="display:flex;align-items:center;gap:20px;padding:20px 26px;margin-top:10px;border:1px solid #E2D6BF;background:#FFFFFF;border-radius:999px;text-align:right"><span class="en" style="font-size:14px;color:#13866F;width:30px">05</span><span style="flex:1;font-size:19px;font-weight:500">السجل التجاري وشهادة الزكاة والتصنيف</span><span class="en" style="font-size:14px;color:#4B5160">PDF ↓</span></a>
+</div>
+</div>
+</section>
+
+<!-- TEAM -->
+<section id="team" style="padding:120px 0;background:#F3ECDF">
+<div class="wrap" style="text-align:center;display:flex;flex-direction:column;gap:48px">
+<div style="display:flex;flex-direction:column;align-items:center;gap:18px;text-align:center"><span aria-hidden="true" style="width:56px;height:1px;background:#1ABC9C"></span><h2 style="margin:0;font-size:52px;font-weight:500">الفريق الذي ينفّذ</h2><span class="eb" style="color:#4B5160">The Team</span></div>
+<div class="cgrid" style="--b:140px;display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:22px">
+<div class="hov" style="display:flex;flex-direction:column;gap:10px"><div style="overflow:hidden;border-radius:22px"><img class="bw" src="/_blob/841a79ab8e4bf4dd728689f44068b6c9" alt="محمود عروب" loading="lazy" style="width:100%;aspect-ratio:3 / 4;object-fit:cover;object-position:top;display:block"></div><span style="font-size:18px;font-weight:600">محمود عروب</span><span style="font-size:15px;color:#4B5160;margin-top:-4px">المدير العام</span></div>
+<div class="hov" style="display:flex;flex-direction:column;gap:10px"><div style="overflow:hidden;border-radius:22px"><img class="bw" src="/_blob/f18400f7c603c08e3a2b7f55f3842f7f" alt="هيثم الحلبي" loading="lazy" style="width:100%;aspect-ratio:3 / 4;object-fit:cover;object-position:top;display:block"></div><span style="font-size:18px;font-weight:600">هيثم الحلبي</span><span style="font-size:15px;color:#4B5160;margin-top:-4px">مدير المشاريع</span></div>
+<div class="hov" style="display:flex;flex-direction:column;gap:10px"><div style="overflow:hidden;border-radius:22px"><img class="bw" src="/_blob/350e27aaf809a062b3a82cadc0e1c8da" alt="عبدالرحمن حمور" loading="lazy" style="width:100%;aspect-ratio:3 / 4;object-fit:cover;object-position:top;display:block"></div><span style="font-size:18px;font-weight:600">عبدالرحمن حمور</span><span style="font-size:15px;color:#4B5160;margin-top:-4px">مدير مشروع</span></div>
+<div class="hov" style="display:flex;flex-direction:column;gap:10px"><div style="overflow:hidden;border-radius:22px"><img class="bw" src="/_blob/ea599bb2dd5e0d41a1b6ac0acaf61608" alt="محمد فيصل العرودة" loading="lazy" style="width:100%;aspect-ratio:3 / 4;object-fit:cover;object-position:top;display:block"></div><span style="font-size:18px;font-weight:600">محمد فيصل العرودة</span><span style="font-size:15px;color:#4B5160;margin-top:-4px">مهندس مشاريع</span></div>
+<div class="hov" style="display:flex;flex-direction:column;gap:10px"><div style="overflow:hidden;border-radius:22px"><img class="bw" src="/_blob/2258320e5a2d7cd62c1a274c589ac6bd" alt="ياسر مبيض" loading="lazy" style="width:100%;aspect-ratio:3 / 4;object-fit:cover;object-position:top;display:block"></div><span style="font-size:18px;font-weight:600">ياسر مبيض</span><span style="font-size:15px;color:#4B5160;margin-top:-4px">تطوير الأعمال</span></div>
+<div class="hov" style="display:flex;flex-direction:column;gap:10px"><div style="overflow:hidden;border-radius:22px"><img class="bw" src="/_blob/2bf0ebef3ab1f5017282423a87db76c2" alt="أنس كزكز" loading="lazy" style="width:100%;aspect-ratio:3 / 4;object-fit:cover;object-position:top;display:block"></div><span style="font-size:18px;font-weight:600">أنس كزكز</span><span style="font-size:15px;color:#4B5160;margin-top:-4px">مهندس مبيعات</span></div>
+<div class="hov" style="display:flex;flex-direction:column;gap:10px"><div style="overflow:hidden;border-radius:22px"><img class="bw" src="/_blob/3c96f535f08d93579512e80c3832c1bf" alt="أماني المجري" loading="lazy" style="width:100%;aspect-ratio:3 / 4;object-fit:cover;object-position:top;display:block"></div><span style="font-size:18px;font-weight:600">أماني المجري</span><span style="font-size:15px;color:#4B5160;margin-top:-4px">المبيعات والتسويق</span></div>
+</div>
+</div>
+</section>
+
+<!-- CERTIFICATIONS -->
+<section id="certs" style="color:#2E333B;padding:100px 0;background:#FBF8F2">
+<div class="wrap" style="text-align:center;display:flex;flex-direction:column;align-items:center;gap:36px">
+<div style="flex:none;width:100%;display:flex;flex-direction:column;align-items:center;gap:16px;max-width:760px"><span class="eb">Certified Systems</span><h2 style="margin:0;font-size:42px;line-height:1.3;font-weight:500">أنظمة معتمدة دولياً</h2><p style="margin:0;font-size:17px;line-height:1.9;font-weight:500;color:#4B5160">صادرة من TNV تحت اعتماد United Accreditation Foundation (UAF) العضو في IAF، ويمكن التحقق منها عبر iafcertsearch.org.</p></div>
+<div class="certs" style="width:100%;max-width:1180px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px">
+<div style="background:#FFFFFF;border:1px solid #E2D6BF;padding:28px;border-radius:22px;overflow:hidden;display:flex;flex-direction:column;align-items:center;gap:8px"><span class="en" style="font-size:22px;font-weight:500">ISO 9001</span><span class="en" style="font-size:14px;color:#13866F">2015</span><span style="font-size:15px;color:#4B5160">إدارة الجودة</span></div>
+<div style="background:#FFFFFF;border:1px solid #E2D6BF;padding:28px;border-radius:22px;overflow:hidden;display:flex;flex-direction:column;align-items:center;gap:8px"><span class="en" style="font-size:22px;font-weight:500">ISO 14001</span><span class="en" style="font-size:14px;color:#13866F">2015</span><span style="font-size:15px;color:#4B5160">الإدارة البيئية</span></div>
+<div style="background:#FFFFFF;border:1px solid #E2D6BF;padding:28px;border-radius:22px;overflow:hidden;display:flex;flex-direction:column;align-items:center;gap:8px"><span class="en" style="font-size:22px;font-weight:500">ISO 45001</span><span class="en" style="font-size:14px;color:#13866F">2018</span><span style="font-size:15px;color:#4B5160">الصحة والسلامة المهنية</span></div>
+</div>
+</div>
+</section>
+
+<!-- BLOG -->
+<section id="blog" style="padding:120px 0">
+<div class="wrap" style="text-align:center;display:flex;flex-direction:column;gap:36px">
+<div style="display:flex;flex-direction:column;gap:14px;align-items:center"><span class="eb" style="color:#13866F">Journal</span><h2 style="margin:0;font-size:46px;font-weight:500">المدونة</h2></div>
+<div class="btrack">
+<a href="#" class="hov bcard" style="display:flex;flex-direction:column;gap:14px;flex:none;width:min(600px,84vw);scroll-snap-align:start;text-align:center"><div style="overflow:hidden;border-radius:22px"><img class="bw" src="/_blob/6909bb803a251751b074d0f5571cec10" alt="" loading="lazy" style="width:100%;aspect-ratio:16 / 9;object-fit:cover;display:block"></div><span style="font-size:14px;color:#13866F">الهندسة · 17 سبتمبر 2026</span><span style="font-size:21px;line-height:1.6;font-weight:600">تسخين المسبح بكفاءة: السخانات الشمسية والمضخات الحرارية</span></a>
+<a href="#" class="hov bcard" style="display:flex;flex-direction:column;gap:14px;flex:none;width:min(600px,84vw);scroll-snap-align:start;text-align:center"><div style="overflow:hidden;border-radius:22px"><img class="bw" src="/_blob/ab1e1b1360abc406b999d6872c95e68f" alt="" loading="lazy" style="width:100%;aspect-ratio:16 / 9;object-fit:cover;display:block"></div><span style="font-size:14px;color:#13866F">معالجة المياه · 10 سبتمبر 2026</span><span style="font-size:21px;line-height:1.6;font-weight:600">الأشعة فوق البنفسجية والأوزون: معالجة مكمّلة لمياه المسابح</span></a>
+</div>
+<div style="display:flex;justify-content:center;gap:14px"><button type="button" onClick="{{blogPrev}}" aria-label="السابق" class="barr"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"></path></svg></button><button type="button" onClick="{{blogNext}}" aria-label="التالي" class="barr"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6l-6 6 6 6"></path></svg></button></div>
+<div style="display:flex;justify-content:center"><a class="btn-o" href="#" style="display:inline-flex;align-items:center;gap:10px;padding:15px 34px;border-radius:999px;font-size:17px;font-weight:700">عرض كل المقالات</a></div>
+</div>
+</section>
+
+<!-- PARTNERS + CLIENTS -->
+<section style="padding:100px 0;border-bottom:1px solid #D9CDB4">
+<div class="wrap" style="display:flex;flex-direction:column;gap:34px;align-items:center;text-align:center">
+<div style="width:100%;max-width:1100px;background:linear-gradient(180deg,#FFFFFF,#FBF8F2);border:1.5px solid #E2D6BF;border-radius:44px;padding:44px 0 40px;box-shadow:0 18px 50px rgba(46,51,59,.08);display:flex;flex-direction:column;align-items:center;gap:28px;overflow:hidden">
+<span class="eb" style="color:#13866F">Exclusive Partners · <span style="letter-spacing:0;font-family:'IBM Plex Sans Arabic',sans-serif;font-size:15px;font-weight:700;text-transform:none">شركاء حصريون</span></span>
+<div style="display:flex;flex-wrap:wrap;justify-content:center;gap:14px 56px;padding:0 24px"><span class="en" style="font-size:34px;font-weight:600;letter-spacing:.04em;color:#2E333B">FIBERLI</span><span class="en" style="font-size:34px;font-weight:600;letter-spacing:.04em;color:#2E333B">ASTRALPOOL</span><span class="en" style="font-size:34px;font-weight:600;letter-spacing:.04em;color:#2E333B">OASE</span></div>
+<span aria-hidden="true" style="width:72px;height:3px;border-radius:3px;background:#F28C28"></span>
+<div class="mq " style="--d:55s"><div class="mq-t"><span class="en" style="flex:none;background:#FFFFFF;border:1px solid #E2D6BF;border-radius:999px;padding:12px 26px;font-size:17px;font-weight:600;color:#2E333B;white-space:nowrap">Hayward</span><span class="en" style="flex:none;background:#FFFFFF;border:1px solid #E2D6BF;border-radius:999px;padding:12px 26px;font-size:17px;font-weight:600;color:#2E333B;white-space:nowrap">Pentair</span><span class="en" style="flex:none;background:#FFFFFF;border:1px solid #E2D6BF;border-radius:999px;padding:12px 26px;font-size:17px;font-weight:600;color:#2E333B;white-space:nowrap">Pahlén</span><span class="en" style="flex:none;background:#FFFFFF;border:1px solid #E2D6BF;border-radius:999px;padding:12px 26px;font-size:17px;font-weight:600;color:#2E333B;white-space:nowrap">Crystal Fountains</span><span class="en" style="flex:none;background:#FFFFFF;border:1px solid #E2D6BF;border-radius:999px;padding:12px 26px;font-size:17px;font-weight:600;color:#2E333B;white-space:nowrap">Polin Waterparks</span><span class="en" style="flex:none;background:#FFFFFF;border:1px solid #E2D6BF;border-radius:999px;padding:12px 26px;font-size:17px;font-weight:600;color:#2E333B;white-space:nowrap">Aquashi</span><span class="en" style="flex:none;background:#FFFFFF;border:1px solid #E2D6BF;border-radius:999px;padding:12px 26px;font-size:17px;font-weight:600;color:#2E333B;white-space:nowrap">Acqua Source</span><span class="en" style="flex:none;background:#FFFFFF;border:1px solid #E2D6BF;border-radius:999px;padding:12px 26px;font-size:17px;font-weight:600;color:#2E333B;white-space:nowrap">Aquatic Plus</span><span class="en" style="flex:none;background:#FFFFFF;border:1px solid #E2D6BF;border-radius:999px;padding:12px 26px;font-size:17px;font-weight:600;color:#2E333B;white-space:nowrap">Aqua Industrial Group</span><span class="en" style="flex:none;background:#FFFFFF;border:1px solid #E2D6BF;border-radius:999px;padding:12px 26px;font-size:17px;font-weight:600;color:#2E333B;white-space:nowrap">Elecro Engineering</span><span class="en" style="flex:none;background:#FFFFFF;border:1px solid #E2D6BF;border-radius:999px;padding:12px 26px;font-size:17px;font-weight:600;color:#2E333B;white-space:nowrap">Onix</span><span class="en" style="flex:none;background:#FFFFFF;border:1px solid #E2D6BF;border-radius:999px;padding:12px 26px;font-size:17px;font-weight:600;color:#2E333B;white-space:nowrap">Prozone</span><span class="en" style="flex:none;background:#FFFFFF;border:1px solid #E2D6BF;border-radius:999px;padding:12px 26px;font-size:17px;font-weight:600;color:#2E333B;white-space:nowrap">Coates</span><span class="en" style="flex:none;background:#FFFFFF;border:1px solid #E2D6BF;border-radius:999px;padding:12px 26px;font-size:17px;font-weight:600;color:#2E333B;white-space:nowrap">Cepex</span><span class="en" style="flex:none;background:#FFFFFF;border:1px solid #E2D6BF;border-radius:999px;padding:12px 26px;font-size:17px;font-weight:600;color:#2E333B;white-space:nowrap">Tylö</span><span class="en" style="flex:none;background:#FFFFFF;border:1px solid #E2D6BF;border-radius:999px;padding:12px 26px;font-size:17px;font-weight:600;color:#2E333B;white-space:nowrap">Helo</span><span class="en" style="flex:none;background:#FFFFFF;border:1px solid #E2D6BF;border-radius:999px;padding:12px 26px;font-size:17px;font-weight:600;color:#2E333B;white-space:nowrap">Finnleo</span><span class="en" style="flex:none;background:#FFFFFF;border:1px solid #E2D6BF;border-radius:999px;padding:12px 26px;font-size:17px;font-weight:600;color:#2E333B;white-space:nowrap">Amerec</span><span style="display:contents" aria-hidden="true"><span class="en" style="flex:none;background:#FFFFFF;border:1px solid #E2D6BF;border-radius:999px;padding:12px 26px;font-size:17px;font-weight:600;color:#2E333B;white-space:nowrap">Hayward</span><span class="en" style="flex:none;background:#FFFFFF;border:1px solid #E2D6BF;border-radius:999px;padding:12px 26px;font-size:17px;font-weight:600;color:#2E333B;white-space:nowrap">Pentair</span><span class="en" style="flex:none;background:#FFFFFF;border:1px solid #E2D6BF;border-radius:999px;padding:12px 26px;font-size:17px;font-weight:600;color:#2E333B;white-space:nowrap">Pahlén</span><span class="en" style="flex:none;background:#FFFFFF;border:1px solid #E2D6BF;border-radius:999px;padding:12px 26px;font-size:17px;font-weight:600;color:#2E333B;white-space:nowrap">Crystal Fountains</span><span class="en" style="flex:none;background:#FFFFFF;border:1px solid #E2D6BF;border-radius:999px;padding:12px 26px;font-size:17px;font-weight:600;color:#2E333B;white-space:nowrap">Polin Waterparks</span><span class="en" style="flex:none;background:#FFFFFF;border:1px solid #E2D6BF;border-radius:999px;padding:12px 26px;font-size:17px;font-weight:600;color:#2E333B;white-space:nowrap">Aquashi</span><span class="en" style="flex:none;background:#FFFFFF;border:1px solid #E2D6BF;border-radius:999px;padding:12px 26px;font-size:17px;font-weight:600;color:#2E333B;white-space:nowrap">Acqua Source</span><span class="en" style="flex:none;background:#FFFFFF;border:1px solid #E2D6BF;border-radius:999px;padding:12px 26px;font-size:17px;font-weight:600;color:#2E333B;white-space:nowrap">Aquatic Plus</span><span class="en" style="flex:none;background:#FFFFFF;border:1px solid #E2D6BF;border-radius:999px;padding:12px 26px;font-size:17px;font-weight:600;color:#2E333B;white-space:nowrap">Aqua Industrial Group</span><span class="en" style="flex:none;background:#FFFFFF;border:1px solid #E2D6BF;border-radius:999px;padding:12px 26px;font-size:17px;font-weight:600;color:#2E333B;white-space:nowrap">Elecro Engineering</span><span class="en" style="flex:none;background:#FFFFFF;border:1px solid #E2D6BF;border-radius:999px;padding:12px 26px;font-size:17px;font-weight:600;color:#2E333B;white-space:nowrap">Onix</span><span class="en" style="flex:none;background:#FFFFFF;border:1px solid #E2D6BF;border-radius:999px;padding:12px 26px;font-size:17px;font-weight:600;color:#2E333B;white-space:nowrap">Prozone</span><span class="en" style="flex:none;background:#FFFFFF;border:1px solid #E2D6BF;border-radius:999px;padding:12px 26px;font-size:17px;font-weight:600;color:#2E333B;white-space:nowrap">Coates</span><span class="en" style="flex:none;background:#FFFFFF;border:1px solid #E2D6BF;border-radius:999px;padding:12px 26px;font-size:17px;font-weight:600;color:#2E333B;white-space:nowrap">Cepex</span><span class="en" style="flex:none;background:#FFFFFF;border:1px solid #E2D6BF;border-radius:999px;padding:12px 26px;font-size:17px;font-weight:600;color:#2E333B;white-space:nowrap">Tylö</span><span class="en" style="flex:none;background:#FFFFFF;border:1px solid #E2D6BF;border-radius:999px;padding:12px 26px;font-size:17px;font-weight:600;color:#2E333B;white-space:nowrap">Helo</span><span class="en" style="flex:none;background:#FFFFFF;border:1px solid #E2D6BF;border-radius:999px;padding:12px 26px;font-size:17px;font-weight:600;color:#2E333B;white-space:nowrap">Finnleo</span><span class="en" style="flex:none;background:#FFFFFF;border:1px solid #E2D6BF;border-radius:999px;padding:12px 26px;font-size:17px;font-weight:600;color:#2E333B;white-space:nowrap">Amerec</span></span></div></div>
+</div>
+<span class="eb" style="color:#13866F;margin-top:36px">Trusted By · <span style="letter-spacing:0;font-family:'IBM Plex Sans Arabic',sans-serif;font-size:15px;font-weight:700;text-transform:none">عملاؤنا</span></span>
+<div style="width:100%;display:flex;flex-direction:column;gap:14px">
+<div class="mq " style="--d:50s"><div class="mq-t"><div title="وزارة الداخلية" style="background:#FFFFFF;border:1px solid #E5DAC4;height:96px;width:170px;flex:none;border-radius:22px;overflow:hidden;display:flex;align-items:center;justify-content:center;padding:16px;box-sizing:border-box"><img src="/_blob/303eae4d5084080635e7c0831a0560c5" alt="وزارة الداخلية" loading="lazy" style="max-width:100%;max-height:56px;object-fit:contain;display:block"></div><div title="وزارة الصحة" style="background:#FFFFFF;border:1px solid #E5DAC4;height:96px;width:170px;flex:none;border-radius:22px;overflow:hidden;display:flex;align-items:center;justify-content:center;padding:16px;box-sizing:border-box"><img src="/_blob/796f4db5846acc19b024504552f3d60d" alt="وزارة الصحة" loading="lazy" style="max-width:100%;max-height:56px;object-fit:contain;display:block"></div><div title="وزارة التعليم" style="background:#FFFFFF;border:1px solid #E5DAC4;height:96px;width:170px;flex:none;border-radius:22px;overflow:hidden;display:flex;align-items:center;justify-content:center;padding:16px;box-sizing:border-box"><img src="/_blob/3b7954283e0f2fc374769d22fdd55415" alt="وزارة التعليم" loading="lazy" style="max-width:100%;max-height:56px;object-fit:contain;display:block"></div><div title="وزارة الرياضة" style="background:#FFFFFF;border:1px solid #E5DAC4;height:96px;width:170px;flex:none;border-radius:22px;overflow:hidden;display:flex;align-items:center;justify-content:center;padding:16px;box-sizing:border-box"><img src="/_blob/23c3959c8aea503f3097ab14bb79b9cd" alt="وزارة الرياضة" loading="lazy" style="max-width:100%;max-height:56px;object-fit:contain;display:block"></div><div title="وزارة الإسكان" style="background:#FFFFFF;border:1px solid #E5DAC4;height:96px;width:170px;flex:none;border-radius:22px;overflow:hidden;display:flex;align-items:center;justify-content:center;padding:16px;box-sizing:border-box"><img src="/_blob/752d7e02b317f45308afc4742f8a364c" alt="وزارة الإسكان" loading="lazy" style="max-width:100%;max-height:56px;object-fit:contain;display:block"></div><div title="أرامكو السعودية" style="background:#FFFFFF;border:1px solid #E5DAC4;height:96px;width:170px;flex:none;border-radius:22px;overflow:hidden;display:flex;align-items:center;justify-content:center;padding:16px;box-sizing:border-box"><img src="/_blob/2c4c051bb0b4f2b4cf99bec9aaaac540" alt="أرامكو السعودية" loading="lazy" style="max-width:100%;max-height:56px;object-fit:contain;display:block"></div><div title="stc" style="background:#FFFFFF;border:1px solid #E5DAC4;height:96px;width:170px;flex:none;border-radius:22px;overflow:hidden;display:flex;align-items:center;justify-content:center;padding:16px;box-sizing:border-box"><img src="/_blob/e4539e4539b4ab7825d4bc80654f6723" alt="stc" loading="lazy" style="max-width:100%;max-height:56px;object-fit:contain;display:block"></div><span style="display:contents" aria-hidden="true"><div title="وزارة الداخلية" style="background:#FFFFFF;border:1px solid #E5DAC4;height:96px;width:170px;flex:none;border-radius:22px;overflow:hidden;display:flex;align-items:center;justify-content:center;padding:16px;box-sizing:border-box"><img src="/_blob/303eae4d5084080635e7c0831a0560c5" alt="وزارة الداخلية" loading="lazy" style="max-width:100%;max-height:56px;object-fit:contain;display:block"></div><div title="وزارة الصحة" style="background:#FFFFFF;border:1px solid #E5DAC4;height:96px;width:170px;flex:none;border-radius:22px;overflow:hidden;display:flex;align-items:center;justify-content:center;padding:16px;box-sizing:border-box"><img src="/_blob/796f4db5846acc19b024504552f3d60d" alt="وزارة الصحة" loading="lazy" style="max-width:100%;max-height:56px;object-fit:contain;display:block"></div><div title="وزارة التعليم" style="background:#FFFFFF;border:1px solid #E5DAC4;height:96px;width:170px;flex:none;border-radius:22px;overflow:hidden;display:flex;align-items:center;justify-content:center;padding:16px;box-sizing:border-box"><img src="/_blob/3b7954283e0f2fc374769d22fdd55415" alt="وزارة التعليم" loading="lazy" style="max-width:100%;max-height:56px;object-fit:contain;display:block"></div><div title="وزارة الرياضة" style="background:#FFFFFF;border:1px solid #E5DAC4;height:96px;width:170px;flex:none;border-radius:22px;overflow:hidden;display:flex;align-items:center;justify-content:center;padding:16px;box-sizing:border-box"><img src="/_blob/23c3959c8aea503f3097ab14bb79b9cd" alt="وزارة الرياضة" loading="lazy" style="max-width:100%;max-height:56px;object-fit:contain;display:block"></div><div title="وزارة الإسكان" style="background:#FFFFFF;border:1px solid #E5DAC4;height:96px;width:170px;flex:none;border-radius:22px;overflow:hidden;display:flex;align-items:center;justify-content:center;padding:16px;box-sizing:border-box"><img src="/_blob/752d7e02b317f45308afc4742f8a364c" alt="وزارة الإسكان" loading="lazy" style="max-width:100%;max-height:56px;object-fit:contain;display:block"></div><div title="أرامكو السعودية" style="background:#FFFFFF;border:1px solid #E5DAC4;height:96px;width:170px;flex:none;border-radius:22px;overflow:hidden;display:flex;align-items:center;justify-content:center;padding:16px;box-sizing:border-box"><img src="/_blob/2c4c051bb0b4f2b4cf99bec9aaaac540" alt="أرامكو السعودية" loading="lazy" style="max-width:100%;max-height:56px;object-fit:contain;display:block"></div><div title="stc" style="background:#FFFFFF;border:1px solid #E5DAC4;height:96px;width:170px;flex:none;border-radius:22px;overflow:hidden;display:flex;align-items:center;justify-content:center;padding:16px;box-sizing:border-box"><img src="/_blob/e4539e4539b4ab7825d4bc80654f6723" alt="stc" loading="lazy" style="max-width:100%;max-height:56px;object-fit:contain;display:block"></div></span></div></div>
+<div class="mq rev" style="--d:50s"><div class="mq-t"><div title="روشن" style="background:#FFFFFF;border:1px solid #E5DAC4;height:96px;width:170px;flex:none;border-radius:22px;overflow:hidden;display:flex;align-items:center;justify-content:center;padding:16px;box-sizing:border-box"><img src="/_blob/8503d5901dc58ca6aa3e735dae0db890" alt="روشن" loading="lazy" style="max-width:100%;max-height:56px;object-fit:contain;display:block"></div><div title="هيلتون" style="background:#FFFFFF;border:1px solid #E5DAC4;height:96px;width:170px;flex:none;border-radius:22px;overflow:hidden;display:flex;align-items:center;justify-content:center;padding:16px;box-sizing:border-box"><img src="/_blob/de7c05956396663b5cc7f7559a205c25" alt="هيلتون" loading="lazy" style="max-width:100%;max-height:56px;object-fit:contain;display:block"></div><div title="ماريوت" style="background:#FFFFFF;border:1px solid #E5DAC4;height:96px;width:170px;flex:none;border-radius:22px;overflow:hidden;display:flex;align-items:center;justify-content:center;padding:16px;box-sizing:border-box"><img src="/_blob/7d9472b3a0c26d1b3d4f17056785c8ae" alt="ماريوت" loading="lazy" style="max-width:100%;max-height:56px;object-fit:contain;display:block"></div><div title="شيراتون" style="background:#FFFFFF;border:1px solid #E5DAC4;height:96px;width:170px;flex:none;border-radius:22px;overflow:hidden;display:flex;align-items:center;justify-content:center;padding:16px;box-sizing:border-box"><img src="/_blob/9d6c010b71304ff282a09b57aef6565d" alt="شيراتون" loading="lazy" style="max-width:100%;max-height:56px;object-fit:contain;display:block"></div><div title="سوفيتيل" style="background:#FFFFFF;border:1px solid #E5DAC4;height:96px;width:170px;flex:none;border-radius:22px;overflow:hidden;display:flex;align-items:center;justify-content:center;padding:16px;box-sizing:border-box"><img src="/_blob/d6045a7acb66baf4ab357bbd3554a939" alt="سوفيتيل" loading="lazy" style="max-width:100%;max-height:56px;object-fit:contain;display:block"></div><div title="كراون بلازا" style="background:#FFFFFF;border:1px solid #E5DAC4;height:96px;width:170px;flex:none;border-radius:22px;overflow:hidden;display:flex;align-items:center;justify-content:center;padding:16px;box-sizing:border-box"><img src="/_blob/2824988afd2c7a0a7f478de3089ed5b0" alt="كراون بلازا" loading="lazy" style="max-width:100%;max-height:56px;object-fit:contain;display:block"></div><div title="حياة ريجنسي الرياض العليا" style="background:#FFFFFF;border:1px solid #E5DAC4;height:96px;width:170px;flex:none;border-radius:22px;overflow:hidden;display:flex;align-items:center;justify-content:center;padding:16px;box-sizing:border-box"><img src="/_blob/1b55e68588267be10d6468f9e0055941" alt="حياة ريجنسي الرياض العليا" loading="lazy" style="max-width:100%;max-height:56px;object-fit:contain;display:block"></div><span style="display:contents" aria-hidden="true"><div title="روشن" style="background:#FFFFFF;border:1px solid #E5DAC4;height:96px;width:170px;flex:none;border-radius:22px;overflow:hidden;display:flex;align-items:center;justify-content:center;padding:16px;box-sizing:border-box"><img src="/_blob/8503d5901dc58ca6aa3e735dae0db890" alt="روشن" loading="lazy" style="max-width:100%;max-height:56px;object-fit:contain;display:block"></div><div title="هيلتون" style="background:#FFFFFF;border:1px solid #E5DAC4;height:96px;width:170px;flex:none;border-radius:22px;overflow:hidden;display:flex;align-items:center;justify-content:center;padding:16px;box-sizing:border-box"><img src="/_blob/de7c05956396663b5cc7f7559a205c25" alt="هيلتون" loading="lazy" style="max-width:100%;max-height:56px;object-fit:contain;display:block"></div><div title="ماريوت" style="background:#FFFFFF;border:1px solid #E5DAC4;height:96px;width:170px;flex:none;border-radius:22px;overflow:hidden;display:flex;align-items:center;justify-content:center;padding:16px;box-sizing:border-box"><img src="/_blob/7d9472b3a0c26d1b3d4f17056785c8ae" alt="ماريوت" loading="lazy" style="max-width:100%;max-height:56px;object-fit:contain;display:block"></div><div title="شيراتون" style="background:#FFFFFF;border:1px solid #E5DAC4;height:96px;width:170px;flex:none;border-radius:22px;overflow:hidden;display:flex;align-items:center;justify-content:center;padding:16px;box-sizing:border-box"><img src="/_blob/9d6c010b71304ff282a09b57aef6565d" alt="شيراتون" loading="lazy" style="max-width:100%;max-height:56px;object-fit:contain;display:block"></div><div title="سوفيتيل" style="background:#FFFFFF;border:1px solid #E5DAC4;height:96px;width:170px;flex:none;border-radius:22px;overflow:hidden;display:flex;align-items:center;justify-content:center;padding:16px;box-sizing:border-box"><img src="/_blob/d6045a7acb66baf4ab357bbd3554a939" alt="سوفيتيل" loading="lazy" style="max-width:100%;max-height:56px;object-fit:contain;display:block"></div><div title="كراون بلازا" style="background:#FFFFFF;border:1px solid #E5DAC4;height:96px;width:170px;flex:none;border-radius:22px;overflow:hidden;display:flex;align-items:center;justify-content:center;padding:16px;box-sizing:border-box"><img src="/_blob/2824988afd2c7a0a7f478de3089ed5b0" alt="كراون بلازا" loading="lazy" style="max-width:100%;max-height:56px;object-fit:contain;display:block"></div><div title="حياة ريجنسي الرياض العليا" style="background:#FFFFFF;border:1px solid #E5DAC4;height:96px;width:170px;flex:none;border-radius:22px;overflow:hidden;display:flex;align-items:center;justify-content:center;padding:16px;box-sizing:border-box"><img src="/_blob/1b55e68588267be10d6468f9e0055941" alt="حياة ريجنسي الرياض العليا" loading="lazy" style="max-width:100%;max-height:56px;object-fit:contain;display:block"></div></span></div></div>
+</div>
+<div style="display:flex;flex-wrap:wrap;justify-content:center;gap:10px 28px;font-size:16px;font-weight:500;color:#4B5160;max-width:1050px;margin-top:10px"><span>وزارة الدفاع</span><span>الهيئة الملكية لمحافظة العلا</span><span>الهيئة العامة للترفيه</span><span>نيوم</span><span>البحر الأحمر الدولية</span><span>شركة الدرعية</span><span>مترو الرياض</span><span>سابك</span><span>سينومي</span><span>برج المملكة</span><span>جراند ميلينيوم</span><span>مستشفى الملك فيصل التخصصي</span><span>مجموعة د. سليمان الحبيب</span><span>بن لادن السعودية</span></div>
+</div>
+</section>
+
+<!-- VISIT -->
+<section id="visit" style="padding:120px 0;background:#FBF8F2">
+<div class="wrap" style="text-align:center;display:flex;flex-direction:column;align-items:center;gap:40px">
+<div style="flex:none;width:100%;display:flex;flex-direction:column;align-items:center;gap:18px;max-width:760px">
+<span class="eb" style="color:#13866F">Private Visit</span>
+<h2 style="margin:0;font-size:46px;line-height:1.3;font-weight:500">احجز موعدك<br><span style="font-weight:600">مع مهندسينا.</span></h2>
+<p style="margin:0;font-size:19px;line-height:2;font-weight:500;color:#4B5160">اختر نوع الزيارة واليوم والوقت المناسب، ونؤكد موعدك على واتساب.</p>
+</div>
+<div class="vbox" style="width:100%;max-width:880px;background:#FFFFFF;border:1.5px solid #E2D6BF;border-radius:40px;padding:40px;box-shadow:0 18px 50px rgba(46,51,59,.08);display:flex;flex-direction:column;align-items:center;gap:34px;box-sizing:border-box">
+<div style="width:100%;display:flex;flex-direction:column;gap:16px"><div style="display:flex;align-items:center;justify-content:center;gap:12px"><span class="en" style="width:34px;height:34px;border-radius:50%;background:#1ABC9C;color:#FFFFFF;display:flex;align-items:center;justify-content:center;font-size:17px;font-weight:700">1</span><span style="font-size:20px;font-weight:700;color:#2E333B">نوع الزيارة</span></div>
+<div class="vg3" style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px"><sc-for list="{vTypes}" as="o" hint-placeholder-count="3"><button type="button" aria-pressed="{o.on}" onClick="{o.pick}" style="{o.style}"><span style="font-size:18px;font-weight:700">{o.label}</span><span style="font-size:14px;font-weight:500;opacity:.85">{o.sub}</span></button></sc-for></div></div>
+<div style="width:100%;display:flex;flex-direction:column;gap:16px"><div style="display:flex;align-items:center;justify-content:center;gap:12px"><span class="en" style="width:34px;height:34px;border-radius:50%;background:#1ABC9C;color:#FFFFFF;display:flex;align-items:center;justify-content:center;font-size:17px;font-weight:700">2</span><span style="font-size:20px;font-weight:700;color:#2E333B">اختر اليوم</span></div>
+<div class="vg6" style="display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px"><sc-for list="{vDays}" as="d" hint-placeholder-count="6"><button type="button" aria-pressed="{d.on}" onClick="{d.pick}" style="{d.style}"><span style="display:block;font-size:15px;font-weight:600">{d.wd}</span><span class="en" style="display:block;font-size:26px;font-weight:600">{d.num}</span><span style="display:block;font-size:14px;font-weight:500">{d.mon}</span></button></sc-for></div></div>
+<div style="width:100%;display:flex;flex-direction:column;gap:16px"><div style="display:flex;align-items:center;justify-content:center;gap:12px"><span class="en" style="width:34px;height:34px;border-radius:50%;background:#1ABC9C;color:#FFFFFF;display:flex;align-items:center;justify-content:center;font-size:17px;font-weight:700">3</span><span style="font-size:20px;font-weight:700;color:#2E333B">اختر الوقت</span></div>
+<div style="display:flex;flex-wrap:wrap;justify-content:center;gap:10px"><sc-for list="{vTimes}" as="o" hint-placeholder-count="5"><button type="button" aria-pressed="{o.on}" onClick="{o.pick}" style="{o.style}">{o.label}</button></sc-for></div></div>
+<div style="width:100%;border-top:1.5px dashed #E2D6BF;padding-top:26px;display:flex;flex-direction:column;align-items:center;gap:16px">
+<span style="font-size:17px;font-weight:600;color:#2E333B;background:#F3ECDF;border-radius:999px;padding:10px 22px">موعدك: {visitSummary}</span>
+<a href="{waVisit}" style="background:#F28C28;color:#2E333B;font-weight:700;font-size:19px;padding:18px 44px;border-radius:999px;box-shadow:0 10px 24px rgba(242,140,40,.3)">أكّد الموعد عبر واتساب</a>
+</div>
+</div>
+</div>
+</section>
+
+<!-- CTA + CONTACT -->
+<section id="contact" style="color:#2E333B;padding:120px 0;background:#E8DCC4">
+<div class="wrap" style="text-align:center;display:flex;flex-direction:column;gap:70px">
+<div style="display:flex;flex-direction:column;align-items:center;gap:20px;text-align:center">
+<span aria-hidden="true" style="width:56px;height:1px;background:#1ABC9C"></span>
+<h2 style="margin:0;font-size:56px;line-height:1.3;font-weight:500">مستعد لبناء شيء استثنائي؟</h2>
+<span class="eb" style="color:#13866F;font-size:15px;font-weight:600">Let's Start Shaping Your Space</span>
+<a href="{{waPlan}}" style="font-size:19px;font-weight:600;color:#2E333B;border-bottom:1px solid #1ABC9C;padding-bottom:4px">أو أرسل مخططك لمراجعة مجانية</a>
+</div>
+<div class="cgrid" style="--b:220px;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px">
+<div style="background:#FFFFFF;border:1px solid #E2D6BF;padding:26px;border-radius:22px;overflow:hidden;display:flex;flex-direction:column;align-items:center;gap:6px"><span class="eb" style="font-size:15px;font-weight:700"><span style="letter-spacing:0;font-family:'IBM Plex Sans Arabic',sans-serif;font-size:15px;font-weight:700;text-transform:none">الهاتف وواتساب</span></span><span class="en" dir="ltr" style="font-size:19px;font-weight:500;text-align:center">+966 11 479 0304</span></div>
+<div style="background:#FFFFFF;border:1px solid #E2D6BF;padding:26px;border-radius:22px;overflow:hidden;display:flex;flex-direction:column;align-items:center;gap:6px"><span class="eb" style="font-size:15px;font-weight:700"><span style="letter-spacing:0;font-family:'IBM Plex Sans Arabic',sans-serif;font-size:15px;font-weight:700;text-transform:none">البريد</span></span><span class="en" style="font-size:19px;font-weight:500">info@newpool.com.sa</span></div>
+<div style="background:#FFFFFF;border:1px solid #E2D6BF;padding:26px;border-radius:22px;overflow:hidden;display:flex;flex-direction:column;align-items:center;gap:6px"><span class="eb" style="font-size:15px;font-weight:700"><span style="letter-spacing:0;font-family:'IBM Plex Sans Arabic',sans-serif;font-size:15px;font-weight:700;text-transform:none">ساعات العمل</span></span><span style="font-size:19px;font-weight:600;line-height:1.8">السبت – الخميس · 8 ص – 5 م<br><span style="color:#2E333B;font-size:17px;font-weight:500">الجمعة إجازة</span></span></div>
+<a href="https://maps.app.goo.gl/wawPjZiDXpvbh1Aw5" style="background:#FFFFFF;border:1px solid #E2D6BF;padding:26px;border-radius:22px;overflow:hidden;display:flex;flex-direction:column;align-items:center;gap:6px"><span class="eb" style="font-size:15px;font-weight:700"><span style="letter-spacing:0;font-family:'IBM Plex Sans Arabic',sans-serif;font-size:15px;font-weight:700;text-transform:none">العنوان · الخريطة ↗</span></span><span style="font-size:19px;font-weight:600;line-height:1.8">شارع التخصصي 6990، حي الرحمانية، الرياض 12342</span></a>
+</div>
+<form class="fld" style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 32px;max-width:900px;width:100%;margin:0 auto">
+<label style="display:flex;flex-direction:column;font-size:17px;font-weight:700;color:#2E333B;text-align:right">الاسم<input type="text" value="{{name}}" onChange="{{setName}}" placeholder="اسمك الكريم"></label>
+<label style="display:flex;flex-direction:column;font-size:17px;font-weight:700;color:#2E333B;text-align:right">الجوال<input type="tel" value="{{phone}}" onChange="{{setPhone}}" placeholder="05XXXXXXXX"></label>
+<label style="display:flex;flex-direction:column;font-size:17px;font-weight:700;color:#2E333B;text-align:right">الشركة أو الجهة<input type="text" value="{{company}}" onChange="{{setCompany}}" placeholder="اختياري"></label>
+<label style="display:flex;flex-direction:column;font-size:17px;font-weight:700;color:#2E333B;text-align:right">موقع المشروع<input type="text" value="{{city}}" onChange="{{setCity}}" placeholder="المدينة / الحي"></label>
+<label style="display:flex;flex-direction:column;font-size:17px;font-weight:700;color:#2E333B;text-align:right">نوع المشروع<select value="{{type}}" onChange="{{setType}}"><option>مسبح</option><option>أعمال مائية أو نافورات</option><option>سبا واستجمام</option><option>حديقة مائية</option><option>صيانة وتطوير</option><option>أخرى</option></select></label>
+<label style="grid-column:1 / -1;display:flex;flex-direction:column;font-size:17px;font-weight:700;color:#2E333B;text-align:right">تفاصيل المشروع<textarea rows="3" value="{{msg}}" onChange="{{setMsg}}" placeholder="نوع المشروع، المساحة التقريبية، المرحلة الحالية..."></textarea></label>
+<label style="grid-column:1 / -1;display:flex;align-items:center;gap:12px;font-size:16px;font-weight:600;color:#2E333B"><input type="checkbox" checked="{{consent}}" onChange="{{toggleConsent}}" style="accent-color:#13866F">أوافق على استخدام بياناتي للرد على طلبي وفق سياسة الخصوصية</label>
+<div style="grid-column:1 / -1;display:flex;justify-content:center;margin-top:10px"><a href="{{waForm}}" style="background:#F28C28;color:#2E333B;font-weight:600;font-weight:700;font-size:16px;padding:18px 44px;border-radius:999px">إرسال عبر واتساب</a></div>
+</form>
+</div>
+</section>
+
+<!-- FOOTER -->
+<footer style="background:#6B7280;color:#F3ECDF;padding:80px 0 32px">
+<div class="wrap" style="display:flex;flex-direction:column;gap:48px">
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:40px">
+<div style="display:flex;flex-direction:column;gap:14px"><img src="/_blob/b86fe1fd8216da3dabd18b415d574c9d" alt="أكوا زين AQUA ZAIN" style="height:110px;width:auto;align-self:center"><p style="margin:0;font-size:16px;line-height:1.9;font-weight:500">هندسة المياه بإتقان. مسابح وجاكوزي ونافورات وسبا في أنحاء المملكة.</p></div>
+<div style="display:flex;flex-direction:column;gap:10px;font-size:16px;font-weight:500"><span class="eb" style="font-size:13px"><span style="letter-spacing:0;font-family:'IBM Plex Sans Arabic',sans-serif;font-size:15px;font-weight:700;text-transform:none">خدماتنا</span></span><a href="#svc-2">هندسة المياه</a><a href="#svc-4">عمارة العافية</a><a href="#svc-3">النافورات والواجهات</a><a href="#svc-0">المسابح العامة والصيانة</a></div>
+<div style="display:flex;flex-direction:column;gap:10px;font-size:16px;font-weight:500"><span class="eb" style="font-size:13px"><span style="letter-spacing:0;font-family:'IBM Plex Sans Arabic',sans-serif;font-size:15px;font-weight:700;text-transform:none">روابط</span></span><a href="#projects">المشاريع</a><a href="#studio">صمّم مسبحك</a><a href="#tenders">المناقصات</a><a href="#visit">احجز زيارة</a><a href="#blog">المدونة</a><a href="#">الملف التعريفي (PDF · 30MB)</a><a href="#">شهادات ISO (PDF)</a></div>
+<div style="display:flex;flex-direction:column;gap:10px;font-size:16px;font-weight:500"><span class="eb" style="font-size:13px"><span style="letter-spacing:0;font-family:'IBM Plex Sans Arabic',sans-serif;font-size:15px;font-weight:700;text-transform:none">تواصل</span></span><span><span class="en" dir="ltr">+966 11 479 0304</span></span><span><span class="en">info@newpool.com.sa</span></span><span>شارع التخصصي 6990، حي الرحمانية، الرياض 12342</span><span>[السجل التجاري] · [الرقم الضريبي]</span></div>
+</div>
+<div style="border-top:1px solid #454B55;padding-top:24px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;font-size:14px"><span>© 2026 أكوا زين. جميع الحقوق محفوظة.</span><span style="display:flex;gap:18px"><a href="#">واتساب</a><a href="https://instagram.com/newpoolsa/">إنستغرام</a><a href="https://twitter.com/NewPoolSA">إكس</a><a href="https://facebook.com/NewPool-SA-346146039182838/">فيسبوك</a><span>·</span><a href="#">السياسات والشروط</a></span></div>
+</div>
+</footer>
+
+<a href="{{waPlain}}" aria-label="تواصل عبر واتساب" title="واتساب" style="position:fixed;left:24px;bottom:24px;z-index:25;width:60px;height:60px;border-radius:50%;background:#25D366;display:flex;align-items:center;justify-content:center;box-shadow:0 8px 24px rgba(37,211,102,.45)"><svg aria-hidden="true" width="32" height="32" viewBox="0 0 24 24" fill="#FFFFFF"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"></path></svg></a>
+</div>
+</x-dc>
+
+<script type="text/x-dc" data-dc-script data-props='{"whatsapp":{"editor":"text","default":"966114790304","section":"التواصل"},"$preview":{"width":1440,"height":19600}}'>
+const AR_NORM = (s) => (s || '').toLowerCase()
+  .replace(/[\u064B-\u0652\u0640]/g, '').replace(/[أإآٱ]/g, 'ا').replace(/ة/g, 'ه').replace(/ى/g, 'ي')
+  .replace(/ؤ/g, 'و').replace(/ئ/g, 'ي').replace(/[^\u0600-\u06FFa-z0-9\s]/g, ' ').replace(/\s+/g, ' ').trim();
+const STEM = (w) => w.replace(/^(وال|بال|فال|كال|لل|ال)/, '').replace(/(ات|ين|ون|يه)$/, '') || w;
+const LEV = (a, b) => { if (a === b) return 0; const m = a.length, n = b.length; if (!m) return n; if (!n) return m;
+  let p = Array.from({ length: n + 1 }, (_, j) => j);
+  for (let i = 1; i <= m; i++) { const c = [i]; for (let j = 1; j <= n; j++) c[j] = Math.min(p[j] + 1, c[j - 1] + 1, p[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1)); p = c; }
+  return p[n]; };
+const INDEX = [
+  ['مسابح فاخرة للقصور والفلل','خدمة · سكني فاخر','#svc-2','خدمة','مسبح مسابح بركه حمام سباحه pool swimming خاص فيلا قصر انفينيتي'],
+  ['مسابح الفنادق والمنتجعات','خدمة · ضيافة','#svc-1','خدمة','مسبح فندق منتجع ريزورت hotel resort علاجي'],
+  ['المسابح الأولمبية والعامة','خدمة · حكومي ورياضي','#svc-0','خدمة','اولمبي نادي رياضي حكومي عام olympic'],
+  ['النافورات والواجهات المائية','خدمة · معالم','#svc-3','خدمة','نافوره نوافير شلال واجهه مائيه fountain waterfall oase'],
+  ['السبا والجاكوزي والساونا','خدمة · عافية','#svc-4','خدمة','جاكوزي سبا ساونا بخار حمام مغربي spa jacuzzi sauna steam'],
+  ['الصيانة والتجديد','خدمة · بعد التسليم','#svc-5','خدمة','صيانه تجديد ترميم اصلاح تنظيف فلتر maintenance repair'],
+  ['إيكو سيليكت: حلول موفرة للطاقة','برنامج','#eco','برنامج','طاقه شمسي مضخه حراريه led اضاءه اوزون uv تدفئه eco'],
+  ['جزيرة سندالة — نيوم','مشروع · ضيافة','#projects','مشروع','سندالة نيوم neom sindalah جزيره'],
+  ['ديم مول','مشروع · تجاري','#projects','مشروع','ديم مول mall تجاري'],
+  ['كراون بلازا الرياض','مشروع · ضيافة','#projects','مشروع','كراون بلازا crowne plaza فندق الرياض'],
+  ['بارك إن العليا','مشروع · ضيافة','#projects','مشروع','بارك ان park inn العليا'],
+  ['فندق راديسون بلو','مشروع · ضيافة','#projects','مشروع','راديسون radisson blu'],
+  ['مجمع SMC السكني','مشروع · سكني','#projects','مشروع','مجمع سكني smc compound'],
+  ['أرسل مخططك لمراجعة مجانية','خدمة مجانية','#contact','تواصل','مخطط رسم تصميم مراجعه مجاني plan drawing'],
+  ['اطلب عرض سعر','تواصل','#contact','تواصل','سعر عرض تكلفه كم price quote واتساب whatsapp'],
+  ['شركاؤنا: Oase · AstralPool · Fiberli','شراكات حصرية','#about','الشركة','oase astralpool fiberli hayward pentair وكيل حصري'],
+  ['صمّم مسبحك','أداة تفاعلية','#studio','أداة','تصميم صمم شكل مسبح تشطيب موزاييك حجر زجاج design'],
+  ['جناح المناقصات وملفات التأهيل','للجهات الحكومية','#tenders','الشركة','مناقصه تاهيل منافسه حكومي ملف شهادات tender'],
+  ['احجز زيارة خاصة مع مهندس','موعد','#visit','تواصل','موعد زياره حجز معاينه اجتماع مهندس visit booking'],
+  ['المسابح العلاجية','خدمة · مستشفيات وتأهيل','#svc-4','خدمة','علاجي علاج مستشفى تاهيل hydrotherapy'],
+  ['حدائق الألعاب المائية','خدمة · مع Polin','#svc-0','خدمة','العاب مائيه زحليقه زحاليق امواج اطفال waterpark slide'],
+  ['الحمام المغربي وغرف البخار','خدمة · عافية','#svc-4','خدمة','حمام مغربي بخار hammam'],
+  ['تسخين المسبح بكفاءة','مقال · الهندسة','#blog','مقال','تسخين سخان شمسي مضخه حراريه مقال مدونه'],
+  ['الأشعة فوق البنفسجية والأوزون','مقال · معالجة المياه','#blog','مقال','uv اوزون كلور معالجه مقال'],
+  ['الفريق','الشركة','#team','الشركة','فريق مدير مهندس team'],
+  ['شهادات ISO','الشركة','#certs','الشركة','iso شهاده جوده سلامه بيئه'],
+  ['ترميم المسابح وإصلاح التسربات','خدمة متخصصة','#services','خدمة','ترميم تسريب تسرب تشقق بلاط عزل عكره renovation leak'],
+  ['ساعات العمل والعنوان','تواصل','#contact','تواصل','ساعات دوام عنوان خريطه موقع مكتب hours map'],
+  ['معرض الصور','صور المشاريع والخدمات','#gallery','الشركة','صور معرض صوره فيديو gallery photos'],
+  ['عن أكوا زين ونيو بول','الشركة','#about','الشركة','الشركه من نحن نيو بول new pool خبره iso']
+].map(([title, sub, href, type, kw]) => ({ title, sub, href, type, words: AR_NORM(title + ' ' + kw).split(' ').map(STEM) }));
+const VOCAB = Array.from(new Set(INDEX.flatMap(e => e.words).filter(w => w.length > 2)));
+const PIMG = [["/_blob/b53769566ffa561d42d9208973af9e0b", "/_blob/efbdc91518d418643a6405a187b14687", "/_blob/87409d7dd3b05bd4243cfce490aeb8d0", "/_blob/b8d1c0ab154b8f1593fa21f339652f78", "/_blob/8a96f8ca59d865da0c42a28645b85e76", "/_blob/92c25550584352854e1d669682bf5188", "/_blob/10c7fed642d6d939ced9b9b8a7906c16", "/_blob/b922a3ad2f2cf477d2b2ca9445cca963"], ["/_blob/3ad0187e3cf78800952a77c798a97fe2", "/_blob/56434ec4e518c7c01554ebd7c048573d", "/_blob/c85a1ebb949916fbec7c7fa5c3fb941a", "/_blob/0d946127dd5093344eab0e3ab05516e9", "/_blob/bb46af42b701742f5f4254810d2b1127", "/_blob/abbc4916ffadf4b590dbfaeec8ac6c50", "/_blob/d0743ee97d70f992bd818ca69a686794", "/_blob/78c0af4f41263c95a7be07c0e92f2ed6"], ["/_blob/81c72e0224a275db5df7cecaadd78e74", "/_blob/10cf033d73b5b94b34a55f50d3064673", "/_blob/d9dad897b3be5f5055d0df371b0f590e", "/_blob/211797b2d9a8993c5c74c9d9e1e8a071", "/_blob/6d01f1280f1db65f183a3efd23dfa4a5", "/_blob/f9a5d745a174401652a88bf0647a1746", "/_blob/2b7dc8019c722375d21e91d5e412ae48", "/_blob/c68e48b7218ea4a0a5c96fdd7b784014"], ["/_blob/df56e2a16a0164913e743c9d4714cc8b", "/_blob/123c9f1d521105b65f6b589e57dfbd06", "/_blob/66d63d5b534d376daa5eba74e80ed743", "/_blob/66c05033ecfc090746920480075c8e3d", "/_blob/746ddcdfc0e42fa1f7005cd63f8988f6", "/_blob/e0263e455831878ee6611bddc2e29c35", "/_blob/f5cd88aa394f427787b9dc8de242dd26"], ["/_blob/4827d475626f9b137f49e948afc41623", "/_blob/c9d85c7206df2d6f3f6abc04757df414", "/_blob/0dbdb5e63ce473603c30dc3fa24106db", "/_blob/ced0a5eb42743ac705f73a66f088e878", "/_blob/0bb41e1d92a826dbb7e71115cc8c7db7", "/_blob/d72ed962f3a5d139896fc1d8dcabfc16", "/_blob/87629a63a851a3e162f28d6ad11e86ec", "/_blob/2aa90bcf7f6dcfc8e3df53e39da210ce"], ["/_blob/0f4996a724efe20613df20b0e3d5a6ea", "/_blob/62d0e2f237409d33bf8a966bd0ac51d2", "/_blob/9c4b9a32eb8fb479b23f730a1eab3538", "/_blob/0335805b220a7740f01a9da428470e5e", "/_blob/ec485a6a9e613eb8daf0e5b88602427d", "/_blob/5630dfec73b4e76fe8a7ab0e82b3e959", "/_blob/3c924338eb9a03b145a09e4bf84c81f2"]];
+const GIMG = ["/_blob/eedc5e8975f0c296b0d9e21613f125bc", "/_blob/6909bb803a251751b074d0f5571cec10", "/_blob/ab1e1b1360abc406b999d6872c95e68f", "/_blob/dc2ae5fa767a15e4fe5dc8d5aa5eaf72", "/_blob/1e0dc2522bf8a39e5cfbf222e42dcf54", "/_blob/db2780684800bac775baf9993330f99b", "/_blob/87a7815c4b3f3d356f69cbdd999257de", "/_blob/091ffe9e86620cfc1da1838c62313111", "/_blob/f5388b9d72d9d8f0365fd7f74be07911", "/_blob/8fce18ca3a7414a8044fe6ad951179f0", "/_blob/3cacc70085bed2a9b4168a72da2f01f9", "/_blob/ad9aa8ad18c6800c37b1c020c406a432", "/_blob/a12f0c79d0d1ee2a9e884bf4b2ab6b8e", "/_blob/4ae80b6cd0e6171483d2df05be48ec69", "/_blob/fd84f1b7e740b014678c5f837f4da8f9", "/_blob/bff61cebe3f1113f8d28f0634de349bb", "/_blob/876fde561a973c05c58327c588106259", "/_blob/5d5e81a5cffdac53b033fba937f2b8d8", "/_blob/a6e7f24d761fe5a0dfad720c1217d18e", "/_blob/cadafddb37666ec8530ac96e117bf82b", "/_blob/8a8486ec39f173f106a08c25a73a664e", "/_blob/97291723c9dfef9fbed998ec250c8610", "/_blob/33beab1ce7b58c2331049a819a2d9515", "/_blob/61c32f34891ea7bd06c35a1cb1e65b8a", "/_blob/30bbdbf521472d1c21971815c38cd24b", "/_blob/75e96788f434ffee8a8e7d6971ee3d62", "/_blob/1df0e9580ce8dd19f0f94feac6312580"];
+const REELS = [["الفيلم الرئيسي", "/_blob/404ce58f85922eff6ee71803bce31927", "/_blob/93810d0daf0e43a7f797565c7d38ce88"], ["ممشى مائي", "/_blob/7b4cd272700e2091aab8f201c8fe2302", "/_blob/09fccb35d9710dd6e5b1af0a8a2562af"], ["ويستفيلد", "/_blob/b9f1dc8bf50b736d06308ce82ec97b0f", "/_blob/dc3d79e003f7167f3d552debbea1b919"], ["الأعمال المائية", "/_blob/f7ea2b6487b73b266bb337bb0bd6f72c", "/_blob/93810d0daf0e43a7f797565c7d38ce88"]];
+const TINT = { 'مقال': '#E6E8EC', 'أداة': '#FBE1C6', 'خدمة': '#E8DCC4', 'مشروع': '#D6EFE8', 'برنامج': '#D6EFE8', 'تواصل': '#FBE1C6', 'الشركة': '#E6E8EC' };
+
+class Component extends DCLogic {
+  constructor(p) { super(p);
+    this.state = { open: 0, filter: 'all', name: '', phone: '', city: '', type: 'مسبح', msg: '', company: '', consent: true, c1: 0, c2: 0, c3: 0, searchOpen: false, menuOpen: false, q: '', theme: (new Date().getHours() >= 6 && new Date().getHours() < 18) ? 'day' : 'night', shape: 'rect', finish: 'mosaic', light: 'warm', len: 12, wid: 5, ex: { jacuzzi: true }, ba: 50, hero: 0, reel: 0, lb: null, page: null, sound: false, vType: 0, vDay: 0, vTime: 1 };
+    this._ripples = []; this._mouse = null; }
+  componentDidMount() {
+    const t0 = performance.now();
+    const count = (t) => { const k = Math.min(1, (t - t0) / 1800), e = 1 - Math.pow(1 - k, 3);
+      this.setState({ c1: Math.round(850 * e), c2: Math.round(20 * e), c3: Math.round(3 * e) });
+      if (k < 1) this._cr = requestAnimationFrame(count); };
+    this._cr = requestAnimationFrame(count);
+    this._img = new Image(); this._img.src = '/_blob/8b40bb12025c9da99bd8d0f1050f17eb';
+    this._img.onload = () => { this._ready = true; this.buildLayers(); };
+    this._loop = (t) => { this.draw(t / 1000); this._raf = requestAnimationFrame(this._loop); };
+  }
+  componentWillUnmount() { cancelAnimationFrame(this._raf); cancelAnimationFrame(this._cr); if (this._ro) this._ro.disconnect(); this.stopSound(); }
+  bindRoot(el) {
+    if (!el || el === this._root) return; this._root = el; this._cx = this._tx = -100; this._cy = this._ty = -100;
+    el.addEventListener('pointermove', (e) => { if (e.pointerType !== 'mouse') return; this._tx = e.clientX; this._ty = e.clientY;
+      const hot = e.target.closest && e.target.closest('a,button,input,select,textarea,label');
+      if (this._cur) { this._cur.style.opacity = 1; this._cur.style.width = this._cur.style.height = hot ? '58px' : '34px'; this._cur.style.margin = hot ? '-29px 0 0 -29px' : '-17px 0 0 -17px'; this._cur.style.background = hot ? 'rgba(26,188,156,.12)' : 'transparent'; }
+      if (this._dot) { this._dot.style.opacity = 1; this._dot.style.transform = 'translate(' + e.clientX + 'px,' + e.clientY + 'px)'; } });
+    el.addEventListener('pointerleave', () => { if (this._cur) this._cur.style.opacity = 0; if (this._dot) this._dot.style.opacity = 0; });
+    const follow = () => { this._cx += (this._tx - this._cx) * 0.18; this._cy += (this._ty - this._cy) * 0.18;
+      if (this._cur) this._cur.style.transform = 'translate(' + this._cx + 'px,' + this._cy + 'px)'; this._fr = requestAnimationFrame(follow); };
+    this._fr = requestAnimationFrame(follow);
+  }
+  startSound() {
+    const AC = window.AudioContext || window.webkitAudioContext; if (!AC) return;
+    const ac = this._ac = new AC(), len = ac.sampleRate * 4, buf = ac.createBuffer(2, len, ac.sampleRate);
+    for (let c = 0; c < 2; c++) { const d = buf.getChannelData(c); let last = 0; for (let i = 0; i < len; i++) { const w = Math.random() * 2 - 1; last = (last + 0.02 * w) / 1.02; d[i] = last * 3.2; } }
+    const src = ac.createBufferSource(); src.buffer = buf; src.loop = true;
+    const lp = ac.createBiquadFilter(); lp.type = 'lowpass'; lp.frequency.value = 520;
+    const gain = ac.createGain(); gain.gain.value = 0; gain.gain.linearRampToValueAtTime(0.35, ac.currentTime + 1.5);
+    const lfo = ac.createOscillator(), lg = ac.createGain(); lfo.frequency.value = 0.12; lg.gain.value = 180; lfo.connect(lg); lg.connect(lp.frequency);
+    src.connect(lp); lp.connect(gain); gain.connect(ac.destination); src.start(); lfo.start(); this._gain = gain;
+  }
+  stopSound() { if (!this._ac) return; const ac = this._ac; this._gain.gain.linearRampToValueAtTime(0, ac.currentTime + 0.6); setTimeout(() => ac.close(), 700); this._ac = null; }
+  bindCanvas(el) {
+    if (!el || el === this._cv) return; this._cv = el; this._ctx = el.getContext('2d');
+    const fit = () => { const r = el.getBoundingClientRect(), d = Math.min(2, window.devicePixelRatio || 1);
+      el.width = Math.max(1, r.width * d); el.height = Math.max(1, r.height * d); this._dpr = d; this.buildLayers(); };
+    if (window.ResizeObserver) { this._ro = new ResizeObserver(fit); this._ro.observe(el); }
+    fit();
+    el.parentElement.addEventListener('pointermove', (e) => { const r = el.getBoundingClientRect();
+      const x = e.clientX - r.left, y = e.clientY - r.top;
+      if (y > r.height * 0.6 && (!this._lastR || performance.now() - this._lastR > 140)) { this._lastR = performance.now(); this._ripples.push({ x, y, t: performance.now() / 1000 }); } });
+  }
+  buildLayers() {
+    if (!this._ready || !this._cv) return;
+    const W = this._cv.width / this._dpr, size = Math.max(170, Math.min(300, W * 0.2));
+    const mk = (tint) => { const c = document.createElement('canvas'); c.width = c.height = Math.ceil(size * 2);
+      const x = c.getContext('2d'); x.scale(2, 2); x.drawImage(this._img, 0, 0, size, size * 408 / 382);
+      if (tint) { x.globalCompositeOperation = 'source-in'; x.fillStyle = tint; x.fillRect(0, 0, size, size * 1.1); } return c; };
+    this._size = size; this._top = mk(null); this._side = mk('#8A4A10'); this._edge = mk('#C66A15');
+  }
+  draw(t) {
+    const cv = this._cv, x = this._ctx; if (!cv || !x) return;
+    const d = this._dpr || 1, W = cv.width / d, H = cv.height / d; x.setTransform(d, 0, 0, d, 0, 0);
+    const hz = H * 0.66, day = this.state.theme === 'day';
+    const P = day ? { s0: '#3F6F76', s1: '#7DB3B1', w0: '#178C80', w1: '#0E4F4A', gl: 'rgba(242,140,40,.30)', ln: '190,245,235' } : { s0: '#262A31', s1: '#2E333B', w0: '#1C4A4D', w1: '#1F2429', gl: 'rgba(26,188,156,.25)', ln: '150,230,215' };
+    let g = x.createLinearGradient(0, 0, 0, hz); g.addColorStop(0, P.s0); g.addColorStop(1, P.s1);
+    x.fillStyle = g; x.fillRect(0, 0, W, hz);
+    const cx = W * 0.26, glow = x.createRadialGradient(cx, hz, 10, cx, hz, W * 0.45);
+    glow.addColorStop(0, P.gl); glow.addColorStop(1, 'rgba(0,0,0,0)'); x.fillStyle = glow; x.fillRect(0, 0, W, H);
+    g = x.createLinearGradient(0, hz, 0, H); g.addColorStop(0, P.w0); g.addColorStop(1, P.w1);
+    x.fillStyle = g; x.fillRect(0, hz, W, H - hz);
+    if (this._ready && this._top) {
+      const s = this._size, h = s * 408 / 382, bob = Math.sin(t * 1.1) * 8, ang = Math.sin(t * 0.45) * 0.55;
+      const sx = Math.cos(ang), lx = cx - (s * sx) / 2, ly = hz - h * 0.78 + bob, depth = 14, dir = Math.sin(ang) >= 0 ? 1 : -1;
+      // reflection with ripple distortion
+      x.save(); x.globalAlpha = 0.32;
+      for (let row = 0; row < h; row += 2) {
+        const off = Math.sin(row * 0.09 - t * 3) * (2 + row * 0.035);
+        const fade = 1 - row / h; x.globalAlpha = 0.34 * fade;
+        x.drawImage(this._top, 0, (h - row - 2) * 2, s * 2, 4, lx + off, hz + 6 + row * 0.9 - bob * 0.4, s * sx, 2);
+      }
+      x.restore();
+      // extrusion for 3D depth
+      for (let i = depth; i > 0; i--) { x.drawImage(i > 2 ? this._side : this._edge, 0, 0, s * 2, h * 2, lx + dir * i * 0.9 * Math.abs(Math.sin(ang) + 0.25), ly + i * 0.55, s * sx, h); }
+      x.save(); x.shadowColor = 'rgba(242,140,40,.45)'; x.shadowBlur = 30;
+      x.drawImage(this._top, 0, 0, s * 2, h * 2, lx, ly, s * sx, h); x.restore();
+    }
+    // water surface lines with perspective
+    for (let i = 0; i < 26; i++) {
+      const k = i / 26, y0 = hz + Math.pow(k, 1.7) * (H - hz); x.beginPath();
+      for (let px = 0; px <= W; px += 16) {
+        const y = y0 + Math.sin(px * (0.012 - k * 0.006) + t * (1.2 + k) + i) * (1 + k * 5); px ? x.lineTo(px, y) : x.moveTo(px, y); }
+      x.strokeStyle = 'rgba(' + P.ln + ',' + (0.05 + 0.1 * k) + ')'; x.lineWidth = 0.6 + k * 1.2; x.stroke();
+    }
+    // horizon shimmer
+    x.fillStyle = 'rgba(232,220,196,.35)'; x.fillRect(0, hz, W, 1);
+    // ripples (logo base + pointer)
+    const now = performance.now() / 1000, rings = [{ x: cx, y: hz + 10, t: Math.floor(now / 1.6) * 1.6 }].concat(this._ripples);
+    this._ripples = this._ripples.filter(r => now - r.t < 2.6);
+    rings.forEach(r => { const a = now - r.t; if (a < 0 || a > 2.6) return;
+      for (let j = 0; j < 3; j++) { const rr = (a - j * 0.25) * 70; if (rr <= 0) continue;
+        x.beginPath(); x.ellipse(r.x, r.y, rr, rr * 0.22, 0, 0, Math.PI * 2);
+        x.strokeStyle = 'rgba(200,245,235,' + Math.max(0, 0.35 * (1 - a / 2.6)) + ')'; x.lineWidth = 1; x.stroke(); } });
+  }
+  search(q) {
+    const nq = AR_NORM(q); if (!nq) return { list: [], fix: '' };
+    const toks = nq.split(' ').map(STEM).filter(Boolean); let fixed = [];
+    const scored = INDEX.map(e => { let sc = 0;
+      toks.forEach(tk => { let best = 0;
+        e.words.forEach(w => { let v = 0;
+          if (w === tk) v = 1; else if (w.startsWith(tk) || tk.startsWith(w) && w.length > 2) v = 0.85; else if (w.includes(tk) && tk.length > 2) v = 0.7;
+          else { const dd = LEV(tk, w), m = Math.max(tk.length, w.length); const r = 1 - dd / m; if (r >= 0.55 && m > 2) v = r * 0.8; }
+          if (v > best) best = v; });
+        sc += best; });
+      return { e, sc: sc / toks.length }; }).filter(r => r.sc > 0.4).sort((a, b) => b.sc - a.sc).slice(0, 6);
+    toks.forEach(tk => { if (VOCAB.includes(tk)) { fixed.push(tk); return; }
+      let bw = tk, bd = 99; VOCAB.forEach(w => { const dd = LEV(tk, w); if (dd < bd && dd <= Math.max(1, Math.floor(tk.length / 3))) { bd = dd; bw = w; } }); fixed.push(bw); });
+    const fix = fixed.join(' '); return { list: scored.map(r => r.e), fix: fix !== toks.join(' ') ? fix : '' };
+  }
+  renderVals() {
+    const S = this.state, wa = (this.props.whatsapp ?? '966114790304').replace(/\D/g, '') || '966114790304';
+    const link = (txt) => 'https://wa.me/' + wa + '?text=' + encodeURIComponent(txt);
+    const svc = [
+      ['المسابح الأولمبية والعامة', 'حكومي ورياضي', 'مسابح بمقاسات معتمدة للأندية والجهات الحكومية، بأنظمة ترشيح وتحكم تتحمل الاستخدام الكثيف.', ['مسابح أولمبية', 'مسابح عامة', 'ملاعب رياضية', 'حدائق مائية']],
+      ['مسابح الفنادق والمنتجعات', 'ضيافة', 'مسابح لا متناهية الحافة ومسابح علاجية تصنع تجربة الضيف، مصممة لتنسجم مع عمارة الفندق.', ['مسابح الفنادق', 'مسابح علاجية', 'أندية صحية']],
+      ['مسابح القصور والفلل', 'سكني فاخر', 'مسابح خاصة بتوقيع فريد: تشطيبات حجرية وزجاجية، إضاءة ليلية، وتحكم ذكي من جوالك.', ['مسابح خاصة', 'ألعاب مائية', 'شلالات']],
+      ['النافورات والواجهات المائية', 'معالم', 'نوافير راقصة ومعالم مائية للمدن والمجمعات التجارية، بالشراكة مع Oase.', ['نوافير مدنية', 'واجهات مائية', 'جدران مائية']],
+      ['السبا والجاكوزي والساونا', 'عافية', 'أجنحة عافية متكاملة: جاكوزي ساخن وبارد، غرف بخار وساونا بأنظمة Tylö وHelo.', ['جاكوزي ساخن وبارد', 'ساونا', 'غرف بخار']],
+      ['الصيانة والتجديد', 'بعد التسليم', 'عقود صيانة دورية وتجديد للمسابح القائمة لرفع كفاءتها وجودة مائها.', ['عقود صيانة', 'تجديد وترميم', 'إصلاح']]
+    ];
+    const services = svc.map((s, i) => ({ id: 'svc-' + i, num: String(i + 1).padStart(2, '0'), title: s[0], tag: s[1], body: s[2], items: s[3],
+      open: S.open === i, sign: S.open === i ? '−' : '+', toggle: () => this.setState({ open: S.open === i ? -1 : i }) }));
+    const cats = [['all', 'الكل'], ['hosp', 'ضيافة'], ['com', 'تجاري'], ['res', 'سكني']];
+    const filters = cats.map(([k, l]) => ({ label: l, active: S.filter === k, pick: () => this.setState({ filter: k }),
+      style: 'all:unset;cursor:pointer;font-size:16px;letter-spacing:0;padding:8px 2px;border-bottom:1px solid ' + (S.filter === k ? '#1ABC9C;color:#2E333B;font-weight:600' : 'transparent;color:#4B5160') }));
+    const all = [['جزيرة سندالة — نيوم', 'نيوم', 'hosp', 'ضيافة', '2024', 'مسابح إنفينيتي تطل على البحر الأحمر ضمن أولى وجهات نيوم الفاخرة.'], ['ديم مول', 'المملكة العربية السعودية', 'com', 'تجاري', '2018', 'نوافير راقصة مضاءة وستارة مائية تشكّل واجهة المول ليلاً ونهاراً.'], ['فندق كراون بلازا الرياض', 'الرياض', 'hosp', 'ضيافة', '—', 'نوافير مضيئة أمام واجهة الفندق.'],
+      ['فندق بارك إن العليا', 'الرياض', 'hosp', 'ضيافة', '2023', 'مسبح تحيط به النخيل ومباني الفندق.'], ['فندق راديسون بلو', 'المملكة العربية السعودية', 'hosp', 'ضيافة', '2022', 'مسبح داخلي بجلسات على واجهة زجاجية.'], ['مجمع SMC السكني', 'المملكة العربية السعودية', 'res', 'سكني', '—', 'مسبح داخلي بجلسات مظللة.']];
+    const bgs = ['#3A4049', '#424852', '#363C45'];
+    const mkP = (p) => { const k = all.indexOf(p), ims = PIMG[k]; return { name: p[0], place: p[1], cat: p[3], year: p[4], desc: p[5], cover: ims[0], count: ims.length, open: () => this.setState({ lb: { title: p[0], list: ims, i: 0 } }) }; };
+    const projects = all.filter(p => S.filter === 'all' || p[2] === S.filter).map(mkP);
+    const allProjects = all.map(mkP);
+
+    const chip2 = (on) => 'all:unset;cursor:pointer;font-size:16px;padding:11px 20px;border-radius:999px;box-sizing:border-box;' + (on ? 'background:#F28C28;color:#2E333B;font-weight:600;border:1px solid #13866F' : 'border:1px solid #C9BFA9;color:#2E333B');
+    const chip = chip2;
+    const mk = (key, list) => list.map(([v, l]) => ({ label: l, on: S[key] === v, style: chip(S[key] === v), pick: () => this.setState({ [key]: v }) }));
+    const exList = [['jacuzzi', 'جاكوزي ملحق'], ['heating', 'تدفئة بمضخة حرارية'], ['waterfall', 'شلال'], ['smart', 'تحكم ذكي بالجوال']];
+    const opts = { shape: mk('shape', [['rect', 'مستطيل'], ['free', 'شكل حر'], ['infinity', 'إنفينيتي']]),
+      finish: mk('finish', [['mosaic', 'موزاييك'], ['stone', 'حجر طبيعي'], ['glass', 'زجاج فاخر']]),
+      light: mk('light', [['none', 'بدون'], ['warm', 'دافئة'], ['rgb', 'ألوان متغيرة']]),
+      extras: exList.map(([v, l]) => { const on = !!S.ex[v]; return { label: l, on, style: chip(on), pick: () => this.setState({ ex: { ...S.ex, [v]: !on } }) }; }) };
+    const maxW = 380, maxH = 230, sc = Math.min(maxW / S.len, maxH / S.wid), pw = S.len * sc, ph = S.wid * sc, px = (560 - pw) / 2 - (S.ex.jacuzzi ? 30 : 0), py = (380 - ph) / 2;
+    let path;
+    if (S.shape === 'free') { const r = ph / 2;
+      path = 'M' + (px + r) + ' ' + py + ' C' + (px + pw * 0.45) + ' ' + (py - 18) + ',' + (px + pw * 0.6) + ' ' + (py + ph * 0.25) + ',' + (px + pw - r * 0.8) + ' ' + (py + 6) + ' A' + (r * 0.9) + ' ' + (r * 0.9) + ' 0 0 1 ' + (px + pw - r * 0.6) + ' ' + (py + ph - 4) + ' C' + (px + pw * 0.55) + ' ' + (py + ph + 16) + ',' + (px + pw * 0.4) + ' ' + (py + ph * 0.7) + ',' + (px + r) + ' ' + (py + ph) + ' A' + r + ' ' + r + ' 0 0 1 ' + (px + r) + ' ' + py + ' Z'; }
+    else { const rr = S.shape === 'infinity' ? 4 : 14;
+      path = 'M' + (px + rr) + ' ' + py + ' H' + (px + pw - rr) + ' Q' + (px + pw) + ' ' + py + ' ' + (px + pw) + ' ' + (py + rr) + ' V' + (py + ph - rr) + ' Q' + (px + pw) + ' ' + (py + ph) + ' ' + (px + pw - rr) + ' ' + (py + ph) + ' H' + (px + rr) + ' Q' + px + ' ' + (py + ph) + ' ' + px + ' ' + (py + ph - rr) + ' V' + (py + rr) + ' Q' + px + ' ' + py + ' ' + (px + rr) + ' ' + py + ' Z'; }
+    const water = { mosaic: '#2BAFB0', stone: '#3F8C8A', glass: '#58C6D4' }[S.finish];
+    const pv = { path, water, edge: { mosaic: '#F2EBDD', stone: '#B9AD94', glass: '#E6EEF0' }[S.finish],
+      glow: S.light === 'rgb' ? '#C77DFF' : '#FFD08A', glowOp: S.light === 'none' ? 0 : 0.55,
+      infinity: S.shape === 'infinity', infX: px, infY: py + ph + 6, infW: pw,
+      jacuzzi: !!S.ex.jacuzzi, jx: px + pw + 52, jy: py + 44, waterfall: !!S.ex.waterfall,
+      wfX: px + pw / 2 - 45, wfY: py - 20, wfPath: 'M' + (px + pw / 2 - 30) + ' ' + (py - 6) + ' v14 M' + (px + pw / 2) + ' ' + (py - 6) + ' v16 M' + (px + pw / 2 + 30) + ' ' + (py - 6) + ' v14',
+      dims: S.len + ' × ' + S.wid + ' m' };
+    const exTxt = exList.filter(([v]) => S.ex[v]).map(([, l]) => l).join('، ') || 'بدون';
+    const spec = { look: opts.shape.find(o => o.on).label + ' · ' + opts.finish.find(o => o.on).label, area: S.len * S.wid, extras: exTxt };
+    const studioTxt = 'مرحباً أكوا زين، صممت مسبحي في الموقع:\nالشكل: ' + opts.shape.find(o => o.on).label + '\nالتشطيب: ' + opts.finish.find(o => o.on).label + '\nالإضاءة: ' + opts.light.find(o => o.on).label + '\nالمقاس: ' + S.len + '×' + S.wid + ' م\nالإضافات: ' + exTxt;
+    const hr = new Date().getHours(), greeting = hr >= 4 && hr < 12 ? 'صباح الخير' : 'مساء الخير';
+    const vt = ['معاينة في موقعك', 'اجتماع في مكتبنا', 'اجتماع أونلاين'];
+    const vsub = ['نأتي إلى موقع مشروعك', 'في مقرنا بالرياض', 'عبر اتصال مرئي'];
+    const vcard = (on) => 'all:unset;cursor:pointer;box-sizing:border-box;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;text-align:center;padding:16px 12px;border-radius:22px;border:1.5px solid ' + (on ? '#13866F;background:#F28C28;color:#2E333B;box-shadow:0 8px 20px rgba(242,140,40,.28)' : '#E2D6BF;background:#FBF8F2;color:#2E333B');
+    const vTypes = vt.map((l, i) => ({ label: l, sub: vsub[i], on: S.vType === i, style: vcard(S.vType === i), pick: () => this.setState({ vType: i }) }));
+    const days = []; for (let d = 1; days.length < 6 && d < 14; d++) { const dt = new Date(); dt.setDate(dt.getDate() + d); if (dt.getDay() !== 5) days.push(dt); }
+    const vDays = days.map((dt, i) => ({ wd: dt.toLocaleDateString('ar-EG', { weekday: 'long' }), num: dt.getDate(), mon: dt.toLocaleDateString('ar-EG', { month: 'long' }),
+      on: S.vDay === i, style: vcard(S.vDay === i) + 'padding:14px 8px;gap:2px;', pick: () => this.setState({ vDay: i }) }));
+    const tm = ['9:00 ص', '10:30 ص', '12:00 م', '1:30 م', '3:30 م'];
+    const vTimes = tm.map((l, i) => ({ label: l, on: S.vTime === i, style: vcard(S.vTime === i) + 'padding:13px 24px;border-radius:999px;font-size:17px;font-weight:600;', pick: () => this.setState({ vTime: i }) }));
+    const pickedDay = days[S.vDay] || days[0];
+    const visitTxt = 'مرحباً أكوا زين، أرغب في حجز موعد:\nنوع الزيارة: ' + vt[S.vType] + '\nاليوم: ' + pickedDay.toLocaleDateString('ar-EG', { weekday: 'long', day: 'numeric', month: 'long' }) + '\nالوقت: ' + tm[S.vTime];
+    const reels = REELS.map((r, i) => ({ label: r[0], on: S.reel === i, pick: () => this.setState({ reel: i }), style: 'all:unset;cursor:pointer;font-size:16px;letter-spacing:0;padding:8px 2px;border-bottom:1px solid ' + (S.reel === i ? '#1ABC9C;color:#2E333B;font-weight:600' : 'transparent;color:#4B5160') }));
+    const gallery = GIMG.map((src, i) => ({ src, open: () => this.setState({ lb: { title: 'معرض الأعمال', list: GIMG, i } }) }));
+    const L = S.lb, lbList = L ? L.list : [], lbI = L ? L.i : 0, go = (d) => this.setState({ lb: { ...L, i: (lbI + d + lbList.length) % lbList.length } });
+    const lbThumbs = lbList.map((src, i) => ({ src, pick: () => this.setState({ lb: { ...L, i } }), style: 'all:unset;cursor:pointer;flex:0 0 84px;height:60px;overflow:hidden;border-radius:10px;opacity:' + (i === lbI ? '1;outline:2px solid #1ABC9C' : '.5') }));
+    const sr = this.search(S.q);
+    const results = sr.list.map(e => ({ title: e.title, sub: e.sub, href: e.href, badge: e.type, tint: TINT[e.type] || '#E8DCC4' }));
+    const popular = ['مسبح خاص', 'جاكوزي', 'نافورة', 'صيانة', 'ساونا', 'نيوم'].map(l => ({ label: l, pick: () => this.setState({ q: l }) }));
+    const formTxt = 'مرحباً أكوا زين،\nالاسم: ' + S.name + '\nالجوال: ' + S.phone + '\nالجهة: ' + S.company + '\nموقع المشروع: ' + S.city + '\nنوع المشروع: ' + S.type + '\nالتفاصيل: ' + S.msg;
+    const on = (k) => (e) => this.setState({ [k]: e.target.value });
+    const HV = REELS.slice(0, 3);
+    const heroDots = HV.map((_, i) => ({ style: 'display:block;height:4px;border-radius:4px;transition:width .4s;background:' + (S.hero === i ? '#F28C28;width:34px' : 'rgba(255,255,255,.5);width:14px') }));
+    const menuLinks = [['#about','من نحن'],['#services','خدماتنا'],['#projects','المشاريع'],['#gallery','معرض الأعمال'],['#studio','صمّم مسبحك'],['#tenders','المناقصات'],['#blog','المدونة'],['#visit','احجز زيارة'],['#contact','تواصل']].map(([href,label]) => ({ href, label }));
+    return { ...S, blogPrev: (e) => { const t = e.currentTarget.closest('section').querySelector('.btrack'); t.scrollBy({ left: t.clientWidth * 0.8 }); }, blogNext: (e) => { const t = e.currentTarget.closest('section').querySelector('.btrack'); t.scrollBy({ left: -t.clientWidth * 0.8 }); }, menuLinks, toggleMenu: () => this.setState({ menuOpen: !S.menuOpen }), closeMenu: () => this.setState({ menuOpen: false }), heroSrc: HV[S.hero][1], heroPoster: HV[S.hero][2], heroKey: 'h' + S.hero, heroDots, heroNext: () => this.setState({ hero: (S.hero + 1) % HV.length }), reels, reelSrc: REELS[S.reel][1], reelPoster: REELS[S.reel][2], gallery, galleryHome: gallery.slice(0, 12), galleryCount: gallery.length, projectsHome: projects.slice(0, 4), allProjects, pageOpen: !!S.page, pageGallery: S.page === 'gallery', pageProjects: S.page === 'projects', pageTitle: S.page === 'gallery' ? 'معرض الأعمال' : 'كل المشاريع', openAllGallery: () => this.setState({ page: 'gallery' }), openAllProjects: () => this.setState({ page: 'projects' }), closePage: () => this.setState({ page: null }),
+      lbOpen: !!L, lbTitle: L ? L.title : '', lbSrc: lbList[lbI] || '', lbPos: L ? (lbI + 1) + ' / ' + lbList.length : '', lbThumbs,
+      lbClose: () => this.setState({ lb: null }), lbNext: () => go(1), lbPrev: () => go(-1),
+      services, filters, projects, results, popular, opts, pv, spec, greeting, vTypes, vDays, vTimes, waVisit: link(visitTxt), visitSummary: vt[S.vType] + ' · ' + pickedDay.toLocaleDateString('ar-EG', { weekday: 'long', day: 'numeric', month: 'long' }) + ' · ' + tm[S.vTime],
+      rootRef: (el) => this.bindRoot(el), curRef: (el) => { this._cur = el; }, dotRef: (el) => { this._dot = el; },
+      soundOn: S.sound, soundLabel: S.sound ? 'إيقاف صوت الماء' : 'تشغيل صوت الماء', soundBg: S.sound ? 'rgba(26,188,156,.35)' : 'rgba(232,220,196,.1)',
+      toggleSound: () => { if (S.sound) this.stopSound(); else this.startSound(); this.setState({ sound: !S.sound }); },
+      isNight: S.theme === 'night', isDay: S.theme === 'day', themeLabel: S.theme === 'night' ? 'وضع النهار' : 'وضع الليل',
+      toggleTheme: () => this.setState({ theme: S.theme === 'night' ? 'day' : 'night' }),
+      setLen: (e) => this.setState({ len: +e.target.value }), setWid: (e) => this.setState({ wid: +e.target.value }),
+      baPos: S.ba, baClip: 'inset(0 0 0 ' + S.ba + '%)', setBa: (e) => this.setState({ ba: +e.target.value }),
+      waStudio: link(studioTxt), waTender: link('مرحباً، نرغب في الحصول على ملف تأهيل لمناقصة.'),
+      noResults: !!S.q.trim() && results.length === 0, showPopular: !S.q.trim(), hasCorrection: !!sr.fix, correction: sr.fix,
+      applyCorrection: () => this.setState({ q: sr.fix }),
+      openSearch: () => { this.setState({ searchOpen: true }); setTimeout(() => this._si && this._si.focus(), 30); },
+      closeSearch: () => this.setState({ searchOpen: false }),
+      searchKey: (e) => { if (e.key === 'Escape') this.setState({ searchOpen: false }); if (e.key === 'Enter' && results[0]) { this.setState({ searchOpen: false }); location.hash = results[0].href; } },
+      searchRef: (el) => { this._si = el; }, canvasRef: (el) => this.bindCanvas(el), setQ: on('q'),
+      setName: on('name'), setPhone: on('phone'), setCity: on('city'), setCompany: on('company'), toggleConsent: () => this.setState({ consent: !S.consent }), setType: on('type'), setMsg: on('msg'),
+      waForm: link(formTxt), waPlan: link('مرحباً، أرغب في إرسال مخطط مشروعي للمراجعة المجانية.'), waPlain: link('مرحباً أكوا زين'),
+      waQ: link('مرحباً، أبحث عن: ' + S.q) };
+  }
+}
+</script>
+</body>
+</html>
